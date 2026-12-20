@@ -1,0 +1,94 @@
+
+/* Neutral class badges with a small marker for each class */
+
+:is(#assassin-list, #recruit-list) .dossier {
+    --class-marker: #7c8587;
+}
+
+:is(#assassin-list, #recruit-list) .dossier[data-assassin-class="medic"],
+.class-composition-item[data-assassin-class="medic"] {
+    --class-marker: #527460;
+}
+
+:is(#assassin-list, #recruit-list) .dossier[data-assassin-class="scout"],
+.class-composition-item[data-assassin-class="scout"] {
+    --class-marker: #52718a;
+}
+
+:is(#assassin-list, #recruit-list) .dossier[data-assassin-class="infiltrator"],
+.class-composition-item[data-assassin-class="infiltrator"] {
+    --class-marker: #77647b;
+}
+
+:is(#assassin-list, #recruit-list) .dossier[data-assassin-class="sailor"],
+.class-composition-item[data-assassin-class="sailor"] {
+    --class-marker: #65776d;
+}
+
+:is(#assassin-list, #recruit-list) .dossier[data-assassin-class="heavy-hitter"],
+.class-composition-item[data-assassin-class="heavy-hitter"] {
+    --class-marker: #856b57;
+}
+
+:is(#assassin-list, #recruit-list) .dossier .dossier-class,
+.class-composition-item {
+    display: inline-flex;
+    align-items: center;
+    gap: 6px;
+    width: fit-content;
+    max-width: 100%;
+    padding: 4px 9px;
+    background: #f1f2ef;
+    color: #3b454b;
+    border: 1px solid #cfd5d1;
+    border-radius: 4px;
+    font-size: 11px !important;
+    font-weight: 650;
+    line-height: 1.25;
+    letter-spacing: 0;
+}
+
+:is(#assassin-list, #recruit-list) .dossier .dossier-class {
+    margin-top: 5px;
+}
+
+:is(#assassin-list, #recruit-list) .dossier .dossier-class::before,
+.class-composition-item::before {
+    content: "";
+    display: inline-block;
+    flex: 0 0 6px;
+    width: 6px;
+    height: 6px;
+    background: var(--class-marker, #7c8587);
+    border-radius: 50%;
+}
+
+/* Align Classes with the filters and personnel count */
+
+#class-composition.class-composition {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 7px;
+    margin: 5px 0 12px;
+    padding: 0 26px;
+}
+
+.class-composition-label {
+    margin-right: 4px;
+    color: #59666d;
+    font-size: 12px;
+    font-weight: 700;
+    line-height: 1.5;
+}
+
+.class-composition-item {
+    margin: 0;
+    white-space: nowrap;
+}
+
+@media (max-width: 620px) {
+    #class-composition.class-composition {
+        padding: 0 22px;
+    }
+}

@@ -1,0 +1,87 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Login - AC: Brotherhood Manager</title>
+
+    <link rel="stylesheet" href="/css/style.css">
+    <link rel="stylesheet" href="/css/auth.css">
+    <link rel="stylesheet" href="/css/site-theme.css">
+</head>
+
+<body>
+
+<header>
+    <h1>AC: Brotherhood Manager</h1>
+
+    <nav aria-label="Main navigation">
+        <a href="/">Home</a>
+        <a href="/pages/brotherhood.html">Brotherhood</a>
+        <a href="/pages/missions.html">Missions</a>
+        <span id="auth-nav"></span>
+    </nav>
+</header>
+
+<main class="auth-page">
+
+    <div class="auth-intro">
+        <h2>Login</h2>
+        <p>Welcome back to the Brotherhood</p>
+    </div>
+
+    <section class="auth-card">
+
+        <form action="/login" method="POST" class="auth-form">
+
+            <div class="auth-field">
+                <label for="username">Username:</label>
+                <div class="auth-input-row">
+                    <input
+                        type="text"
+                        id="username"
+                        name="username"
+                        autocomplete="username"
+                        required
+                    >
+                </div>
+            </div>
+
+            <div class="auth-field">
+                <label for="password">Password:</label>
+                <div class="auth-input-row">
+                    <input
+                        type="password"
+                        id="password"
+                        name="password"
+                        autocomplete="current-password"
+                        required
+                    >
+                </div>
+            </div>
+
+            <button type="submit" class="auth-submit">Login</button>
+
+        </form>
+
+        <p class="auth-switch">
+            Don't have an account?
+            <a href="register.html">Register</a>
+        </p>
+
+    </section>
+
+</main>
+
+<footer>
+    <p>AC: Brotherhood manager - Web Applications coursework 2026</p>
+    <p>st88353 4402BDA</p>
+</footer>
+
+<script src="/js/auth.js"></script>
+
+    <script src="/js/site-theme.js"></script>
+</body>
+</html>

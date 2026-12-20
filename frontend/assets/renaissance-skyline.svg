@@ -1,0 +1,79 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 350" preserveAspectRatio="xMidYMid slice">
+  <defs>
+    <linearGradient id="sky" x2="0" y2="1">
+      <stop stop-color="#d5d6d4"/>
+      <stop offset=".65" stop-color="#e6e3dc"/>
+      <stop offset="1" stop-color="#c8c2b7"/>
+    </linearGradient>
+    <linearGradient id="dome" x2="1" y2=".3">
+      <stop stop-color="#a5a099"/>
+      <stop offset=".48" stop-color="#d9d0c1"/>
+      <stop offset="1" stop-color="#898982"/>
+    </linearGradient>
+    <linearGradient id="fog" x2="0" y2="1">
+      <stop stop-color="#fbf8f2" stop-opacity="0"/>
+      <stop offset="1" stop-color="#f2f0ea" stop-opacity=".48"/>
+    </linearGradient>
+    <pattern id="grain" width="14" height="14" patternUnits="userSpaceOnUse">
+      <path d="M2 3h1M11 6h1M5 12h1" stroke="#73736d" stroke-opacity=".10"/>
+    </pattern>
+  </defs>
+  <path fill="url(#sky)" d="M0 0H1400V350H0Z"/>
+  <path d="M0 197Q150 147 292 175T606 173T930 153T1400 183V350H0Z" fill="#a7a49f" opacity=".32"/>
+  <path d="M0 230Q230 168 388 210T743 197T1122 171T1400 207V350H0Z" fill="#b5afa4" opacity=".35"/>
+  <!-- Far rooftops -->
+  <g fill="#a7a39b" opacity=".64">
+    <path d="M500 255v-70l23-13 22 13v70ZM551 255v-49l19-15 17 15v49ZM595 255v-80l14-5 14 5v80Z"/>
+    <path d="M660 255v-57l30-24 30 24v57ZM733 255v-77l28-13 25 13v77Z"/>
+    <path d="M1020 255v-61l24-19 26 19v61ZM1075 255v-91l29-13 27 13v91Z"/>
+    <path d="M1181 255v-59l33-22 32 22v59ZM1251 255v-77l18-21 19 21v77Z"/>
+  </g>
+  <!-- Campanile -->
+  <g transform="translate(702,56)">
+    <path d="M11 171V29H61V171Z" fill="#9e978e" stroke="#7a7772" stroke-width="3"/>
+    <path d="M7 30L35 7 64 30Z" fill="#827f79"/>
+    <path d="M11 39h50M11 70h50M11 106h50M11 143h50" stroke="#d2c9b8" stroke-width="4"/>
+    <path d="M23 47v18M45 47v18M23 79v19M45 79v19M23 115v20M45 115v20" stroke="#575e60" stroke-width="7"/>
+  </g>
+  <!-- Great cathedral dome -->
+  <g transform="translate(845,23)">
+    <path d="M-52 240V187H184V240Z" fill="#c0b4a1"/>
+    <path d="M-26 190Q-25 76 67 31Q158 76 159 190Z" fill="url(#dome)" stroke="#757773" stroke-width="4"/>
+    <path d="M67 34Q22 88 17 185M67 34Q112 88 119 185M67 34V190" fill="none" stroke="#777975" stroke-width="5"/>
+    <path d="M-26 189H159V203H-26Z" fill="#817d77"/>
+    <path d="M45 32V17H89V32Z" fill="#b9ae9c" stroke="#77736a" stroke-width="3"/>
+    <path d="M51 17L67 2 83 17Z" fill="#74726d"/>
+    <path d="M67 1V-11" stroke="#6c6b65" stroke-width="3"/>
+    <path d="M-46 246V193h16v53M161 246V193h17v53" fill="#9c9487"/>
+    <g stroke="#958e80" stroke-width="2">
+      <path d="M-44 217H-30M161 217H177"/>
+    </g>
+  </g>
+  <!-- Townhouses and roofs -->
+  <g fill="#afa69a" stroke="#8c877e" stroke-width="2">
+    <path d="M620 350V256L648 238 693 250V350Z"/>
+    <path d="M1000 350V242L1037 223 1095 237V350Z"/>
+    <path d="M1100 350V228L1162 202 1215 225V350Z"/>
+    <path d="M1220 350V241L1264 218 1327 232V350Z"/>
+    <path d="M1330 350V211L1365 195 1400 210V350Z"/>
+  </g>
+  <g stroke="#656864" opacity=".45" stroke-width="5">
+    <path d="M645 279v21M667 279v21M1023 270v25M1063 270v25M1136 259v25M1179 259v25M1248 273v24M1292 273v24M1361 241v28"/>
+  </g>
+  <!-- Right-side tower -->
+  <g transform="translate(1311,-20)">
+    <path d="M0 0H89V370H0Z" fill="#85837e"/>
+    <path d="M0 0H89V370H0Z" fill="url(#grain)"/>
+    <path d="M6 15h77M6 65h77M6 115h77M6 165h77M6 215h77" stroke="#a6a39b" stroke-width="6"/>
+    <path d="M18 41h17M54 41h17M18 89h17M54 89h17M18 143h17M54 143h17" stroke="#4e5555" stroke-width="11"/>
+  </g>
+  <!-- Crimson vertical banner -->
+  <g transform="translate(1270,7)">
+    <path d="M0 0H35V232L18 213 0 232Z" fill="#86252c" opacity=".82"/>
+    <path d="M5 10V206M30 10V206" stroke="#a85251" stroke-width="2"/>
+    <path d="M17 66 6 124 17 114 28 124Z" fill="#d5c3ae" opacity=".82"/>
+  </g>
+  <path d="M950 90q10-12 19 0 8-9 16 0M1008 63q7-7 14 0 7-7 14 0" stroke="#6f7776" stroke-width="2" fill="none" opacity=".7"/>
+  <path d="M0 0H1400V350H0Z" fill="url(#fog)"/>
+</svg>

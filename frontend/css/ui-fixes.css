@@ -1,0 +1,1763 @@
+/* -------------------------------------------------
+   HEADER ASSASSIN INSIGNIA
+------------------------------------------------- */
+
+header h1 {
+    display: flex !important;
+    align-items: center !important;
+    gap: 12px !important;
+}
+
+
+header h1::before {
+    content: "" !important;
+
+    width: 25px !important;
+    height: 27px !important;
+
+    flex: 0 0 25px !important;
+
+    display: block !important;
+
+    position: static !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    background: #d52b35 !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    box-shadow: none !important;
+
+    transform: none !important;
+
+    -webkit-mask-image:
+        url("/assets/assassin-insignia.png");
+
+    mask-image:
+        url("/assets/assassin-insignia.png");
+
+    -webkit-mask-repeat:
+        no-repeat;
+
+    mask-repeat:
+        no-repeat;
+
+    -webkit-mask-position:
+        center;
+
+    mask-position:
+        center;
+
+    -webkit-mask-size:
+        contain;
+
+    mask-size:
+        contain;
+}
+
+
+/* -------------------------------------------------
+   HOME PROFILE INSIGNIA
+------------------------------------------------- */
+
+.profile-sigil-frame {
+    width: 82px;
+    height: 82px;
+
+    flex: 0 0 82px;
+
+    display: grid;
+    place-items: center;
+
+    overflow: hidden;
+
+    background:
+        rgba(
+            255,
+            255,
+            255,
+            0.015
+        );
+
+    border:
+        1px solid
+        #566068;
+
+    border-radius:
+        50%;
+}
+
+
+img.profile-sigil {
+    width: 62px !important;
+    height: 62px !important;
+
+    max-width: 62px !important;
+    max-height: 62px !important;
+
+    display: block !important;
+
+    position: static !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    object-fit:
+        contain !important;
+
+    background:
+        transparent !important;
+
+    border:
+        0 !important;
+
+    border-radius:
+        0 !important;
+
+    box-shadow:
+        none !important;
+
+    transform:
+        none !important;
+
+    filter:
+        none !important;
+}
+
+
+.profile-sigil::before,
+.profile-sigil::after,
+.profile-sigil-frame::before,
+.profile-sigil-frame::after,
+.assassin-insignia,
+.insignia-outline,
+.insignia-blade {
+    display:
+        none !important;
+
+    content:
+        none !important;
+}
+
+
+/* -------------------------------------------------
+   GUEST HOME INSIGNIA
+------------------------------------------------- */
+
+.home-hero-insignia {
+    width:
+        min(
+            170px,
+            75%
+        );
+
+    height:
+        auto;
+
+    display:
+        block;
+
+    margin:
+        auto;
+
+    object-fit:
+        contain;
+}
+
+
+/* -------------------------------------------------
+   BUREAU UPGRADES
+------------------------------------------------- */
+
+#bureau-upgrades,
+#bureau-upgrades * {
+    box-sizing:
+        border-box;
+
+    font-family:
+        inherit !important;
+}
+
+
+#bureau-upgrades {
+    padding:
+        18px !important;
+
+    display:
+        grid !important;
+
+    grid-template-columns:
+        repeat(
+            3,
+            minmax(
+                0,
+                1fr
+            )
+        ) !important;
+
+    gap:
+        16px !important;
+
+    align-items:
+        stretch !important;
+
+    background:
+        #f3f5f2 !important;
+}
+
+
+#bureau-upgrades > * {
+    width:
+        100% !important;
+
+    min-width:
+        0 !important;
+
+    min-height:
+        0 !important;
+
+    height:
+        100% !important;
+
+    margin:
+        0 !important;
+
+    padding:
+        20px !important;
+
+    display:
+        flex !important;
+
+    flex-direction:
+        column !important;
+
+    gap:
+        12px !important;
+
+    position:
+        relative;
+
+    overflow:
+        hidden !important;
+
+    background:
+        #fafbf8 !important;
+
+    border:
+        1px solid
+        #cbd1cf !important;
+
+    border-top:
+        3px solid
+        #b88a46 !important;
+
+    border-radius:
+        5px !important;
+
+    box-shadow:
+        0 5px 14px
+        rgba(
+            12,
+            18,
+            22,
+            0.055
+        ) !important;
+}
+
+
+#bureau-upgrades h3 {
+    width:
+        auto !important;
+
+    min-height:
+        0 !important;
+
+    margin:
+        0 !important;
+
+    padding:
+        0 !important;
+
+    background:
+        transparent !important;
+
+    color:
+        #182027 !important;
+
+    border:
+        0 !important;
+
+    font-size:
+        18px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.25 !important;
+
+    letter-spacing:
+        0 !important;
+
+    text-transform:
+        none !important;
+}
+
+
+#bureau-upgrades p {
+    width:
+        auto !important;
+
+    min-height:
+        0 !important;
+
+    margin:
+        0 !important;
+
+    padding:
+        0 !important;
+
+    color:
+        #636e75 !important;
+
+    font-size:
+        14px !important;
+
+    font-weight:
+        400 !important;
+
+    line-height:
+        1.5 !important;
+
+    letter-spacing:
+        0 !important;
+
+    text-transform:
+        none !important;
+}
+
+
+#bureau-upgrades h3 + p {
+    margin-top:
+        4px !important;
+
+    color:
+        #252e34 !important;
+
+    font-size:
+        14px !important;
+
+    font-weight:
+        700 !important;
+
+    letter-spacing:
+        0 !important;
+
+    text-transform:
+        none !important;
+}
+
+
+#bureau-upgrades h3 + p + p {
+    min-height:
+        44px !important;
+
+    color:
+        #69747b !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        400 !important;
+
+    line-height:
+        1.5 !important;
+}
+
+
+#bureau-upgrades strong {
+    width:
+        100% !important;
+
+    min-height:
+        42px !important;
+
+    margin:
+        0 !important;
+
+    padding:
+        10px
+        12px !important;
+
+    display:
+        flex !important;
+
+    align-items:
+        center !important;
+
+    background:
+        #ecefeb !important;
+
+    border:
+        0 !important;
+
+    border-left:
+        3px solid
+        #b88a46 !important;
+
+    color:
+        #253038 !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.4 !important;
+}
+
+
+#bureau-upgrades form {
+    width:
+        100% !important;
+
+    margin:
+        auto
+        0
+        0 !important;
+
+    padding:
+        0 !important;
+
+    display:
+        flex !important;
+
+    justify-content:
+        flex-end !important;
+
+    align-items:
+        center !important;
+
+    background:
+        transparent !important;
+
+    border:
+        0 !important;
+}
+
+
+#bureau-upgrades button {
+    width:
+        auto !important;
+
+    min-width:
+        170px !important;
+
+    max-width:
+        220px !important;
+
+    min-height:
+        40px !important;
+
+    margin:
+        auto
+        0
+        0
+        auto !important;
+
+    padding:
+        9px
+        15px !important;
+
+    flex:
+        0 0
+        auto !important;
+
+    align-self:
+        flex-end !important;
+
+    background:
+        #aa2028 !important;
+
+    color:
+        white !important;
+
+    border:
+        1px solid
+        #84171e !important;
+
+    border-radius:
+        3px !important;
+
+    box-shadow:
+        none !important;
+
+    font-size:
+        13px !important;
+
+    font-weight:
+        800 !important;
+
+    line-height:
+        1.2 !important;
+
+    white-space:
+        nowrap !important;
+
+    cursor:
+        pointer !important;
+}
+
+
+#bureau-upgrades form button {
+    margin:
+        0 !important;
+}
+
+
+#bureau-upgrades button:hover:not(:disabled) {
+    background:
+        #88181e !important;
+
+    transform:
+        translateY(
+            -1px
+        ) !important;
+}
+
+
+#bureau-upgrades button:disabled {
+    background:
+        #a8aeaa !important;
+
+    border-color:
+        #929996 !important;
+
+    color:
+        #f0f2ef !important;
+
+    cursor:
+        default !important;
+
+    transform:
+        none !important;
+}
+
+
+/* -------------------------------------------------
+   WORLD MAP
+------------------------------------------------- */
+
+.world-map-panel {
+    margin-bottom:
+        22px;
+
+    overflow:
+        hidden;
+}
+
+
+.world-map-heading {
+    align-items:
+        center;
+}
+
+
+.world-map-heading
+> div:first-child {
+    min-width:
+        180px;
+}
+
+
+.world-map-kicker {
+    display:
+        block;
+
+    margin-bottom:
+        3px;
+
+    color:
+        #a72129;
+
+    font-size:
+        10px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        0.07em;
+
+    text-transform:
+        uppercase;
+}
+
+
+.world-map-heading h2 {
+    margin:
+        0;
+}
+
+
+/* -------------------------------------------------
+   CLICKABLE MAP FILTERS
+------------------------------------------------- */
+
+.world-map-legend {
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    justify-content:
+        flex-end;
+
+    gap:
+        7px;
+}
+
+
+.world-map-filter {
+    min-height:
+        34px;
+
+    margin:
+        0;
+
+    padding:
+        6px
+        10px;
+
+    display:
+        inline-flex;
+
+    align-items:
+        center;
+
+    justify-content:
+        center;
+
+    gap:
+        7px;
+
+    background:
+        #f8f9f7;
+
+    color:
+        #536068;
+
+    border:
+        1px solid
+        #c9cfcc;
+
+    border-radius:
+        4px;
+
+    box-shadow:
+        none;
+
+    font-family:
+        inherit;
+
+    font-size:
+        11px;
+
+    font-weight:
+        800;
+
+    line-height:
+        1;
+
+    cursor:
+        pointer;
+
+    transition:
+        background 120ms ease,
+        border-color 120ms ease,
+        color 120ms ease,
+        opacity 120ms ease;
+}
+
+
+.world-map-filter:hover {
+    background:
+        #ffffff;
+
+    border-color:
+        #9da7a2;
+}
+
+
+.world-map-filter.active {
+    background:
+        #1d252b;
+
+    color:
+        #ffffff;
+
+    border-color:
+        #1d252b;
+}
+
+
+.world-map-filter.disabled {
+    background:
+        #ecefed;
+
+    color:
+        #929a9f;
+
+    border-color:
+        #d4d9d6;
+
+    opacity:
+        0.58;
+}
+
+
+.world-map-filter.disabled
+.world-map-dot {
+    filter:
+        grayscale(1);
+
+    opacity:
+        0.45;
+}
+
+
+.world-map-filter:focus-visible {
+    outline:
+        2px solid
+        #b52029;
+
+    outline-offset:
+        2px;
+}
+
+
+.world-map-dot {
+    width:
+        10px;
+
+    height:
+        10px;
+
+    display:
+        inline-block;
+
+    flex:
+        0 0
+        10px;
+
+    border:
+        2px solid
+        white;
+
+    border-radius:
+        50%;
+
+    box-shadow:
+        0 0 0 1px
+        rgba(
+            30,
+            38,
+            43,
+            0.28
+        );
+}
+
+
+.map-dot-active {
+    background:
+        #b52029;
+}
+
+
+.map-dot-completed {
+    background:
+        #3f7758;
+}
+
+
+.map-dot-failed {
+    background:
+        #8c343b;
+}
+
+
+.map-dot-interest {
+    background:
+        #b88948;
+}
+
+
+.map-dot-available {
+    background:
+        #67747c;
+}
+
+
+/* -------------------------------------------------
+   MAP BODY
+------------------------------------------------- */
+
+.world-map-body {
+    padding:
+        16px;
+
+    background:
+        linear-gradient(
+            180deg,
+            #f7f8f5,
+            #edf0ed
+        );
+}
+
+
+.brotherhood-world-map {
+    width:
+        100%;
+
+    height:
+        460px;
+
+    overflow:
+        hidden;
+
+    background:
+        #d9ddda;
+
+    border:
+        1px solid
+        #aeb7b3;
+
+    border-radius:
+        5px;
+
+    box-shadow:
+        inset 0 0 0 1px
+        rgba(
+            255,
+            255,
+            255,
+            0.35
+        );
+}
+
+
+/* -------------------------------------------------
+   MAP SUMMARY
+------------------------------------------------- */
+
+.world-map-summary {
+    margin-top:
+        12px;
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        8px;
+}
+
+
+.world-map-summary-item {
+    min-width:
+        130px;
+
+    padding:
+        9px
+        11px;
+
+    display:
+        flex;
+
+    align-items:
+        baseline;
+
+    gap:
+        7px;
+
+    background:
+        #1b2329;
+
+    border-left:
+        3px solid
+        #ae2028;
+
+    color:
+        #c7ced2;
+}
+
+
+.world-map-summary-item strong {
+    color:
+        white;
+
+    font-size:
+        17px;
+
+    font-weight:
+        900;
+}
+
+
+.world-map-summary-item span {
+    font-size:
+        11px;
+
+    font-weight:
+        700;
+}
+
+
+.world-map-filter-empty {
+    width:
+        100%;
+
+    padding:
+        11px
+        13px;
+
+    background:
+        #ecefed;
+
+    color:
+        #707a80;
+
+    border:
+        1px dashed
+        #b9c0bd;
+
+    font-size:
+        12px;
+
+    text-align:
+        center;
+}
+
+
+/* -------------------------------------------------
+   LEAFLET
+------------------------------------------------- */
+
+.brotherhood-world-map
+.leaflet-control-zoom
+a {
+    color:
+        #1b2329;
+
+    font-family:
+        inherit;
+}
+
+
+.brotherhood-world-map
+.leaflet-popup-content-wrapper {
+    overflow:
+        hidden;
+
+    border-radius:
+        4px;
+
+    box-shadow:
+        0 12px 35px
+        rgba(
+            0,
+            0,
+            0,
+            0.24
+        );
+}
+
+
+.brotherhood-world-map
+.leaflet-popup-content {
+    min-width:
+        240px;
+
+    margin:
+        0;
+
+    font-family:
+        inherit;
+}
+
+
+.world-map-popup-content {
+    padding:
+        15px
+        16px;
+}
+
+
+.world-map-popup-kicker {
+    display:
+        block;
+
+    margin-bottom:
+        3px;
+
+    color:
+        #a72129;
+
+    font-size:
+        9px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        0.07em;
+
+    text-transform:
+        uppercase;
+}
+
+
+.world-map-popup-content h3 {
+    margin:
+        0
+        0
+        11px;
+
+    color:
+        #172027;
+
+    font-size:
+        18px;
+
+    line-height:
+        1.2;
+}
+
+
+.world-map-popup-stats {
+    margin-bottom:
+        10px;
+
+    display:
+        flex;
+
+    flex-wrap:
+        wrap;
+
+    gap:
+        5px;
+}
+
+
+.world-map-popup-stats span {
+    padding:
+        4px
+        6px;
+
+    background:
+        #edf0ed;
+
+    color:
+        #5d676d;
+
+    border:
+        1px solid
+        #d4d9d6;
+
+    font-size:
+        10px;
+}
+
+
+.world-map-popup-stats b {
+    color:
+        #1d252a;
+}
+
+
+.world-map-popup-contacts {
+    margin-bottom:
+        10px;
+
+    padding:
+        8px
+        9px;
+
+    background:
+        #efe7d9;
+
+    border-left:
+        3px solid
+        #b88948;
+
+    color:
+        #544a3d;
+
+    font-size:
+        10px;
+
+    line-height:
+        1.4;
+}
+
+
+.world-map-popup-missions {
+    display:
+        grid;
+
+    gap:
+        5px;
+}
+
+
+.world-map-popup-mission {
+    padding:
+        6px
+        0;
+
+    display:
+        grid;
+
+    grid-template-columns:
+        18px
+        minmax(
+            0,
+            1fr
+        );
+
+    gap:
+        7px;
+
+    align-items:
+        start;
+
+    border-top:
+        1px solid
+        #e1e5e2;
+}
+
+
+.world-map-popup-mission:first-child {
+    border-top:
+        0;
+}
+
+
+.world-map-popup-mission strong {
+    display:
+        block;
+
+    color:
+        #20292f;
+
+    font-size:
+        11px;
+
+    line-height:
+        1.3;
+}
+
+
+.world-map-popup-mission small {
+    display:
+        block;
+
+    margin-top:
+        2px;
+
+    color:
+        #727c82;
+
+    font-size:
+        9px;
+}
+
+
+.map-mission-active {
+    color:
+        #b52029;
+
+    font-weight:
+        900;
+}
+
+
+.map-mission-completed {
+    color:
+        #3f7758;
+
+    font-weight:
+        900;
+}
+
+
+.map-mission-failed {
+    color:
+        #8c343b;
+
+    font-weight:
+        900;
+}
+
+
+.map-mission-interest {
+    color:
+        #b88948;
+
+    font-weight:
+        900;
+}
+
+
+.map-mission-available {
+    color:
+        #67747c;
+
+    font-weight:
+        900;
+}
+
+
+.world-map-popup-more {
+    padding-top:
+        6px;
+
+    color:
+        #707980;
+
+    font-size:
+        9px;
+
+    font-weight:
+        700;
+}
+
+
+/* -------------------------------------------------
+   RECOVERY
+------------------------------------------------- */
+
+.recovery-active-block {
+    margin:
+        15px;
+
+    padding-top:
+        14px;
+
+    border-top:
+        1px solid
+        #d1d6d3;
+}
+
+
+.recovery-active-heading {
+    margin-bottom:
+        10px;
+
+    color:
+        #606b72;
+
+    font-family:
+        inherit;
+
+    font-size:
+        11px;
+
+    font-weight:
+        900;
+
+    letter-spacing:
+        0.055em;
+
+    text-transform:
+        uppercase;
+}
+
+
+/* -------------------------------------------------
+   NETWORK CLOCK
+------------------------------------------------- */
+
+.network-board-clock {
+    color:
+        #707980;
+
+    font-size:
+        12px;
+
+    font-weight:
+        700;
+
+    white-space:
+        nowrap;
+}
+
+
+/* -------------------------------------------------
+   RESPONSIVE
+------------------------------------------------- */
+
+@media (max-width: 900px) {
+
+    #bureau-upgrades {
+        grid-template-columns:
+            repeat(
+                2,
+                minmax(
+                    0,
+                    1fr
+                )
+            ) !important;
+    }
+
+
+    .world-map-heading {
+        align-items:
+            flex-start;
+
+        flex-direction:
+            column;
+    }
+
+
+    .world-map-legend {
+        width:
+            100%;
+
+        justify-content:
+            flex-start;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    header h1::before {
+        width:
+            20px !important;
+
+        height:
+            22px !important;
+
+        flex-basis:
+            20px !important;
+    }
+
+
+    .profile-sigil-frame {
+        width:
+            64px;
+
+        height:
+            64px;
+
+        flex-basis:
+            64px;
+    }
+
+
+    img.profile-sigil {
+        width:
+            48px !important;
+
+        height:
+            48px !important;
+
+        max-width:
+            48px !important;
+
+        max-height:
+            48px !important;
+    }
+
+
+    #bureau-upgrades {
+        padding:
+            12px !important;
+
+        grid-template-columns:
+            1fr !important;
+    }
+
+
+    #bureau-upgrades > * {
+        padding:
+            17px !important;
+    }
+
+
+    #bureau-upgrades button {
+        width:
+            100% !important;
+
+        max-width:
+            none !important;
+    }
+
+
+    .world-map-body {
+        padding:
+            10px;
+    }
+
+
+    .brotherhood-world-map {
+        height:
+            390px;
+    }
+
+
+    .world-map-filter {
+        flex:
+            1 1
+            calc(
+                50% - 7px
+            );
+    }
+
+
+    .world-map-summary-item {
+        flex:
+            1 1
+            calc(
+                50% - 8px
+            );
+    }
+
+}
+/* -------------------------------------------------
+   HEADER NAV ALIGNMENT
+------------------------------------------------- */
+
+header nav {
+    display: flex !important;
+    align-items: center !important;
+}
+
+
+header nav > a,
+header nav .nav-button {
+    height: 40px !important;
+    min-height: 40px !important;
+
+    padding: 0 16px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    margin: 0 !important;
+
+    border: 0 !important;
+    border-radius: 7px !important;
+
+    background: transparent !important;
+
+    color: #c6cdd2 !important;
+
+    font-family: inherit !important;
+    font-size: 13px !important;
+    font-weight: 700 !important;
+    line-height: 1 !important;
+
+    text-decoration: none !important;
+
+    white-space: nowrap !important;
+
+    box-sizing: border-box !important;
+}
+
+
+header nav > a:hover,
+header nav .nav-button:hover {
+    background: #222b32 !important;
+
+    color: #ffffff !important;
+
+    box-shadow:
+        inset 0 -2px 0
+        #b72029 !important;
+}
+
+
+#auth-nav {
+    height: 40px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+
+    align-self: center !important;
+}
+
+
+#auth-nav .nav-form {
+    height: 40px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: center !important;
+}
+
+
+#auth-nav .nav-button {
+    height: 40px !important;
+    min-height: 40px !important;
+
+    margin: 0 !important;
+    padding: 0 16px !important;
+
+    appearance: none !important;
+    -webkit-appearance: none !important;
+
+    vertical-align: middle !important;
+}
+
+
+#auth-nav .nav-button:focus {
+    outline: none;
+}
+
+
+#auth-nav .nav-button:focus-visible {
+    outline:
+        2px solid
+        #b72029;
+
+    outline-offset:
+        -2px;
+}
+/* -------------------------------------------------
+   FINAL NAV ALIGNMENT FIX
+------------------------------------------------- */
+
+header nav {
+    min-height: 56px !important;
+
+    display: flex !important;
+    align-items: stretch !important;
+
+    gap: 0 !important;
+
+    padding: 0 !important;
+
+    overflow: hidden;
+
+    background: #090e12;
+
+    border: 1px solid #354047;
+    border-radius: 8px;
+}
+
+
+/* Home / Brotherhood / Missions */
+
+header nav > a {
+    min-width: 105px !important;
+    height: 56px !important;
+
+    margin: 0 !important;
+    padding: 0 20px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    position: relative;
+
+    background: transparent !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    color: #c8ced2 !important;
+
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+
+    line-height: 1 !important;
+
+    text-decoration: none !important;
+
+    white-space: nowrap !important;
+
+    box-sizing: border-box !important;
+}
+
+
+header nav > a:hover {
+    background: #202932 !important;
+
+    color: white !important;
+}
+
+
+/* -------------------------------------------------
+   AUTH AREA
+------------------------------------------------- */
+
+#auth-nav {
+    height: 56px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: stretch !important;
+
+    align-self: stretch !important;
+
+    border-left: 1px solid #354047;
+
+    box-sizing: border-box !important;
+}
+
+
+/* logout form */
+
+#auth-nav .nav-form {
+    height: 56px !important;
+
+    margin: 0 !important;
+    padding: 0 !important;
+
+    display: flex !important;
+    align-items: stretch !important;
+
+    box-sizing: border-box !important;
+}
+
+
+/* -------------------------------------------------
+   LOGOUT BUTTON
+
+   Must behave exactly like nav links
+------------------------------------------------- */
+
+#auth-nav .nav-button {
+    min-width: 98px !important;
+    height: 56px !important;
+
+    margin: 0 !important;
+    padding: 0 20px !important;
+
+    display: flex !important;
+    align-items: center !important;
+    justify-content: center !important;
+
+    flex: 0 0 auto !important;
+
+    background: transparent !important;
+
+    border: 0 !important;
+    border-radius: 0 !important;
+
+    color: #c8ced2 !important;
+
+    font-family: inherit !important;
+    font-size: 14px !important;
+    font-weight: 800 !important;
+
+    line-height: 1 !important;
+
+    text-align: center !important;
+
+    white-space: nowrap !important;
+
+    appearance: none !important;
+    -webkit-appearance: none !important;
+
+    box-shadow: none !important;
+
+    transform: none !important;
+
+    box-sizing: border-box !important;
+
+    cursor: pointer !important;
+}
+
+
+#auth-nav .nav-button:hover {
+    background: #202932 !important;
+
+    color: white !important;
+
+    transform: none !important;
+}
+
+
+/* -------------------------------------------------
+   ACTIVE PAGE
+------------------------------------------------- */
+
+header nav > a.active,
+header nav > a[aria-current="page"] {
+    background: #202932 !important;
+
+    color: white !important;
+}
+
+
+header nav > a.active::after,
+header nav > a[aria-current="page"]::after {
+    content: "";
+
+    position: absolute;
+
+    left: 14px;
+    right: 14px;
+    bottom: 3px;
+
+    height: 2px;
+
+    background: #b62029;
+}
+
+
+/* -------------------------------------------------
+   MOBILE
+------------------------------------------------- */
+
+@media (max-width: 760px) {
+
+    header nav {
+        max-width: 100%;
+
+        overflow-x: auto;
+        overflow-y: hidden;
+
+        justify-content: flex-start;
+    }
+
+
+    header nav > a {
+        min-width: auto !important;
+
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+
+    #auth-nav .nav-button {
+        min-width: auto !important;
+
+        padding-left: 15px !important;
+        padding-right: 15px !important;
+    }
+
+}

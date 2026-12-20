@@ -1,0 +1,722 @@
+
+/* AC: Brotherhood Manager - cinematic Missions and Brotherhood theme */
+/* Loaded after the existing page styles; no gameplay CSS is removed */
+
+body.ac-cinematic {
+    --ac-red: #951d2a;
+    --ac-ink: #24282a;
+    --ac-paper: #faf9f6;
+    --ac-line: #d8d8d3;
+    margin: 0;
+    color: var(--ac-ink);
+    background: radial-gradient(circle at 8% 18%, #f4f3ef, transparent 40%),
+                linear-gradient(160deg, #e7e9e7, #f1f0ed 60%, #e5e7e6);
+}
+
+.ac-cinematic > header {
+    min-height: 58px;
+    padding: 0 26px;
+    border-bottom: 1px solid #383c3e;
+    background: linear-gradient(100deg, #192024, #252c2f 60%, #151a1d);
+    box-shadow: 0 3px 10px rgba(0,0,0,.16);
+}
+
+.ac-cinematic > header h1 {
+    font-family: Georgia, "Times New Roman", serif;
+    font-size: 14px;
+    font-weight: normal;
+    letter-spacing: .15em;
+    text-transform: uppercase;
+    white-space: nowrap;
+}
+
+.ac-cinematic > header h1::before {
+    content: "";
+    width: 28px;
+    height: 35px;
+    display: block;
+    flex-shrink: 0;
+    background: #bc2834;
+    clip-path: polygon(48% 0, 53% 0, 86% 75%, 100% 83%, 78% 82%,
+        62% 63%, 50% 37%, 39% 63%, 23% 82%, 0 83%, 13% 75%);
+}
+
+.ac-cinematic > header nav > a,
+.ac-cinematic > header nav .nav-button {
+    min-width: 0 !important;
+    height: 58px !important;
+    padding: 0 15px !important;
+    font-family: Georgia, "Times New Roman", serif !important;
+    font-size: 13px !important;
+    font-weight: normal !important;
+    color: #dedfdf !important;
+    letter-spacing: .01em;
+}
+
+.ac-cinematic > header nav > a:hover,
+.ac-cinematic > header nav > a.active,
+.ac-cinematic > header nav > a[aria-current="page"] {
+    color: white !important;
+    background: rgba(255,255,255,.06) !important;
+}
+
+.ac-cinematic > header nav > a.active::after,
+.ac-cinematic > header nav > a[aria-current="page"]::after {
+    height: 3px;
+    bottom: 0;
+    background: #b72532;
+}
+
+.ac-cinematic main {
+    width: min(1500px, calc(100% - 52px));
+    padding-top: 0;
+}
+
+/* The Renaissance header illustration is a local SVG, not an external link */
+.ac-cinematic main > .page-intro {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    box-sizing: border-box;
+    min-height: 198px;
+    margin: 0 0 18px;
+    padding: 26px 32px;
+    border: 0;
+    isolation: isolate;
+    background-image:
+        linear-gradient(90deg, rgba(246,245,242,.99) 0%, rgba(246,245,242,.97) 30%,
+                              rgba(246,245,242,.50) 60%, rgba(246,245,242,.06) 100%),
+        url('/assets/renaissance-skyline.svg');
+    background-position: center, center 53%;
+    background-size: cover;
+    background-repeat: no-repeat;
+}
+
+.ac-cinematic main > .page-intro::before {
+    content: "";
+    position: absolute;
+    z-index: -1;
+    left: 28px;
+    top: 70px;
+    height: 76px;
+    width: 4px;
+    background: var(--ac-red);
+    border-radius: 3px;
+}
+
+.ac-cinematic .ac-eyebrow {
+    margin: 0 0 10px 8px;
+    font: 11px/1.2 Georgia, serif;
+    color: #606262;
+    letter-spacing: .38em;
+    text-transform: uppercase;
+}
+
+.ac-cinematic main > .page-intro h2 {
+    margin: 0 0 4px 8px;
+    color: #1c2022;
+    font: 400 clamp(32px, 4.3vw, 55px)/1.09 Georgia, "Times New Roman", serif;
+    letter-spacing: -.035em;
+}
+
+.ac-cinematic main > .page-intro p {
+    max-width: 700px;
+    margin-left: 8px;
+    color: #667078;
+    font: 15px/1.5 Georgia, "Times New Roman", serif;
+}
+
+.ac-cinematic main > .bureau-strip,
+.ac-cinematic #mission-summary,
+.ac-cinematic #brotherhood-summary {
+    padding: 17px 22px;
+    margin: 0 0 20px;
+    color: #e6e6e2;
+    background: linear-gradient(100deg, #1a2226, #283034 70%, #1b2327);
+    border: 1px solid #414d51;
+    border-radius: 6px;
+    box-shadow: 0 6px 16px rgba(0,0,0,.12);
+    font-size: 13px;
+    letter-spacing: .02em;
+}
+
+.ac-cinematic .panel,
+.ac-cinematic .history-section,
+.ac-cinematic .mission-overview {
+    background: var(--ac-paper);
+    border: 1px solid var(--ac-line);
+    border-radius: 7px;
+    box-shadow: 0 6px 22px rgba(32,37,40,.065);
+}
+
+.ac-cinematic .section-heading,
+.ac-cinematic .history-heading {
+    min-height: 65px;
+    padding: 15px 20px;
+    background: linear-gradient(#fdfdfb, #f1f1ee);
+    border-bottom: 1px solid var(--ac-line);
+}
+
+.ac-cinematic .section-heading h2,
+.ac-cinematic .history-heading h2,
+.ac-cinematic .mission-overview-heading h2 {
+    position: relative;
+    margin: 0;
+    padding-left: 16px;
+    color: #22282b;
+    font: 400 clamp(20px, 2.4vw, 27px)/1.25 Georgia, "Times New Roman", serif;
+    letter-spacing: -.015em;
+}
+
+.ac-cinematic .section-heading h2::before,
+.ac-cinematic .history-heading h2::before,
+.ac-cinematic .mission-overview-heading h2::before {
+    content: "";
+    position: absolute;
+    top: 2px;
+    bottom: 2px;
+    left: 0;
+    width: 3px;
+    background: var(--ac-red);
+    border-radius: 2px;
+}
+
+/* Missions overview */
+.ac-cinematic .mission-overview {
+    margin: 0 0 18px;
+    padding: 20px;
+    border-left: 1px solid var(--ac-line);
+}
+
+.ac-cinematic .mission-overview-heading {
+    align-items: center;
+    margin-bottom: 18px;
+}
+
+.ac-cinematic .mission-overview nav.mission-overview-links {
+    display: flex;
+    align-items: center;
+    gap: 0;
+    padding: 0;
+    background: #f2f2f0;
+    border: 1px solid #d9d9d7;
+    border-radius: 5px;
+    overflow: hidden;
+    box-shadow: none;
+}
+
+.ac-cinematic .mission-overview .mission-overview-links a {
+    min-width: 74px;
+    min-height: 36px;
+    margin: 0;
+    padding: 8px 13px;
+    background: transparent;
+    border: 0;
+    border-right: 1px solid #d9d9d7;
+    border-radius: 0;
+    color: #33393d;
+    font: 13px Georgia, serif;
+    text-decoration: none;
+}
+
+.ac-cinematic .mission-overview .mission-overview-links a:last-child {
+    border-right: 0;
+}
+
+.ac-cinematic .mission-overview .mission-overview-links a:first-child,
+.ac-cinematic .mission-overview .mission-overview-links a:hover,
+.ac-cinematic .mission-overview .mission-overview-links a:focus-visible {
+    background: #8c1d29;
+    color: white;
+}
+
+.ac-cinematic .mission-overview-cards {
+    display: grid;
+    grid-template-columns: repeat(4, minmax(0, 1fr));
+    gap: 11px;
+}
+
+.ac-cinematic .mission-overview-card {
+    display: grid;
+    grid-template-columns: 58px minmax(0, 1fr);
+    grid-template-rows: auto auto auto;
+    align-content: center;
+    column-gap: 12px;
+    row-gap: 4px;
+    min-height: 110px;
+    padding: 16px;
+    background: #f8f8f6;
+    border: 1px solid #e0e1de;
+    border-radius: 5px;
+    color: #25292d;
+    text-decoration: none;
+    box-shadow: 0 2px 8px rgba(0,0,0,.025);
+}
+
+.ac-cinematic .mission-overview-card::before {
+    content: "⌛";
+    display: grid;
+    grid-column: 1;
+    grid-row: 1 / span 3;
+    place-items: center;
+    width: 52px;
+    height: 52px;
+    border-radius: 50%;
+    color: #976834;
+    background: #f3e8d9;
+    font-size: 25px;
+}
+
+.ac-cinematic .mission-overview-card:nth-child(2)::before {
+    content: "⌖";
+    color: #366b88;
+    background: #e4edf2;
+}
+
+.ac-cinematic .mission-overview-card:nth-child(3)::before {
+    content: "♡";
+    color: #9a343d;
+    background: #f5e5e5;
+}
+
+.ac-cinematic .mission-overview-card:nth-child(4)::before {
+    content: "▤";
+    color: #416c53;
+    background: #e5eee5;
+}
+
+.ac-cinematic .mission-overview-card:hover,
+.ac-cinematic .mission-overview-card:focus-visible {
+    transform: translateY(-1px);
+    border-color: #aeb2af;
+    background: #fff;
+}
+
+.ac-cinematic .mission-overview-card .mission-overview-card-label {
+    grid-column: 2;
+    grid-row: 1;
+    align-self: end;
+    color: #333c40;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+.ac-cinematic .mission-overview-card strong {
+    grid-column: 2;
+    grid-row: 2;
+    align-self: center;
+    color: #1b2023;
+    font: 700 30px/1.1 Georgia, serif;
+}
+
+.ac-cinematic .mission-overview-card .mission-overview-card-hint {
+    grid-column: 2;
+    grid-row: 3;
+    color: #738088;
+    font: 12px Georgia, serif;
+}
+
+.ac-cinematic .mission-overview-resource-bar {
+    margin-top: 18px;
+    padding-top: 15px;
+    border-top: 1px solid #dededb;
+}
+
+.ac-cinematic .mission-overview-resource-heading {
+    margin-bottom: 10px;
+}
+
+.ac-cinematic .mission-overview-resource-heading strong {
+    color: #323435;
+    font: 700 17px Georgia, serif;
+}
+
+.ac-cinematic .mission-overview-network-totals {
+    color: #626e74;
+    font: 13px Georgia, serif;
+}
+
+.ac-cinematic .mission-overview .resource-summary {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    min-height: 0;
+    padding: 10px 12px;
+    margin: 0;
+    gap: 9px;
+    background: linear-gradient(110deg, #22292c, #1a2327);
+    border: 1px solid #4a5051;
+    border-left: 4px solid #a87938;
+    border-radius: 5px;
+}
+
+.ac-cinematic .mission-overview .resource-summary .resource-summary-item {
+    display: inline-flex;
+    align-items: center;
+    min-height: 34px;
+    padding: 7px 12px;
+    margin: 0;
+    background: rgba(255,255,255,.06);
+    color: #f0f0ed;
+    border: 1px solid rgba(255,255,255,.16);
+    border-radius: 999px;
+    font: 13px Georgia, serif;
+}
+
+.ac-cinematic .mission-overview .resource-summary .resource-summary-item::before {
+    content: "◈";
+    margin-right: 7px;
+    color: #d6b47d;
+}
+
+.ac-cinematic .mission-overview .resource-summary .resource-summary-empty {
+    color: #e2e2de;
+}
+
+/* Compact active operations and recovery */
+.ac-cinematic .operations-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 14px;
+}
+
+.ac-cinematic .operations-grid .panel {
+    margin: 0;
+    border-radius: 6px;
+}
+
+.ac-cinematic .operations-grid .operation-empty {
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    justify-content: center;
+    min-height: 128px;
+    margin: 0;
+    padding: 24px 12px;
+    background: transparent;
+    color: #6c7780;
+    font: 15px Georgia, serif;
+    text-align: center;
+}
+
+.ac-cinematic .operations-grid .operation-empty::before {
+    content: "✧";
+    display: grid;
+    place-items: center;
+    width: 58px;
+    height: 58px;
+    margin-bottom: 13px;
+    background: #eeeeeb;
+    color: #a3a7a6;
+    border-radius: 50%;
+    font-size: 32px;
+}
+
+.ac-cinematic .operations-grid #recovery-options .operation-empty::before,
+.ac-cinematic .operations-grid #active-recoveries .operation-empty::before {
+    content: "♡";
+}
+
+.ac-cinematic .operations-grid .recovery-active-heading {
+    padding: 11px 14px;
+    background: #f4f4f1;
+    border-top: 1px solid #dddeda;
+    color: #5d676d;
+    font: 12px Georgia, serif;
+}
+
+.ac-cinematic .operations-grid .active-list,
+.ac-cinematic .operations-grid .recovery-list {
+    padding: 10px 12px;
+}
+
+.ac-cinematic .operation-row {
+    background: #fbfaf8;
+}
+
+.ac-cinematic .mission-board-panel,
+.ac-cinematic .world-map-panel {
+    margin-top: 14px;
+}
+
+/* Brotherhood tools, class badges and compact dossiers */
+.ac-cinematic #training-stock {
+    margin-bottom: 18px;
+    background: #fbfaf6;
+    border: 1px solid #d8d7cf;
+    border-left: 3px solid #ab823b;
+    border-radius: 5px;
+}
+
+.ac-cinematic .personnel-tools {
+    padding: 19px 20px 14px;
+    background: #faf9f6;
+}
+
+.ac-cinematic .personnel-tool-field label {
+    color: #626d72;
+    font-size: 12px;
+}
+
+.ac-cinematic .personnel-tool-field input,
+.ac-cinematic .personnel-tool-field select {
+    min-height: 42px;
+    border: 1px solid #d1d5d2;
+    border-radius: 5px;
+    background: white;
+    color: #30363a;
+}
+
+.ac-cinematic .personnel-reset {
+    min-height: 42px;
+}
+
+.ac-cinematic #class-composition.class-composition {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 8px;
+    padding: 0 20px;
+}
+
+.ac-cinematic .class-composition-label {
+    margin-right: 4px;
+    color: #515b62;
+    font: 700 13px Georgia, serif;
+}
+
+.ac-cinematic .class-composition-item,
+.ac-cinematic #assassin-list .dossier-class {
+    width: fit-content;
+    padding: 4px 9px;
+    color: #414951;
+    background: #f1f0ee;
+    border: 1px solid #dadbd7;
+    border-radius: 4px;
+    font-size: 11px;
+    font-weight: 650;
+}
+
+.ac-cinematic .class-composition-item[data-assassin-class="infiltrator"],
+.ac-cinematic #assassin-list [data-assassin-class="infiltrator"] .dossier-class {
+    color: #634b73;
+    background: #f2eef5;
+    border-color: #d9d0e2;
+}
+
+.ac-cinematic .class-composition-item[data-assassin-class="medic"],
+.ac-cinematic #assassin-list [data-assassin-class="medic"] .dossier-class {
+    color: #33654e;
+    background: #eaf2eb;
+    border-color: #cbdcce;
+}
+
+.ac-cinematic .class-composition-item[data-assassin-class="scout"],
+.ac-cinematic #assassin-list [data-assassin-class="scout"] .dossier-class {
+    color: #356481;
+    background: #ecf3f6;
+    border-color: #cddde6;
+}
+
+.ac-cinematic .class-composition-item[data-assassin-class="sailor"],
+.ac-cinematic #assassin-list [data-assassin-class="sailor"] .dossier-class {
+    color: #416b6f;
+    background: #edf3f2;
+    border-color: #cadad7;
+}
+
+.ac-cinematic .class-composition-item[data-assassin-class="heavy-hitter"],
+.ac-cinematic #assassin-list [data-assassin-class="heavy-hitter"] .dossier-class {
+    color: #82573b;
+    background: #f5ede8;
+    border-color: #e6d3c7;
+}
+
+.ac-cinematic #personnel-count {
+    padding: 0 20px 8px;
+    color: #737e82;
+    font: 12px Georgia, serif;
+}
+
+.ac-cinematic #assassin-list {
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    padding: 12px 19px 20px;
+    gap: 13px;
+}
+
+.ac-cinematic #assassin-list > .dossier {
+    position: relative;
+    min-height: 220px;
+    border: 1px solid #d9dcd8;
+    border-top: 1px solid #d9dcd8;
+    border-radius: 6px;
+    background: #fdfcf9;
+    box-shadow: 0 4px 13px rgba(0,0,0,.065);
+    overflow: hidden;
+}
+
+.ac-cinematic #assassin-list > .dossier .dossier-header {
+    min-height: 100px;
+    padding: 14px 12px 12px 106px;
+    border-bottom: 1px solid #deded8;
+}
+
+.ac-cinematic #assassin-list > .dossier .dossier-name-row {
+    gap: 6px;
+}
+
+.ac-cinematic #assassin-list > .dossier h3 {
+    font: 700 17px/1.25 Georgia, serif;
+    color: #242a2f;
+}
+
+.ac-cinematic #assassin-list .status-label {
+    padding: 3px 5px;
+    font-size: 9px;
+    border-radius: 3px;
+}
+
+.ac-cinematic #assassin-list > .dossier .dossier-body {
+    padding: 10px 13px 13px;
+}
+
+.ac-cinematic #assassin-list .ac-portrait {
+    position: absolute;
+    top: 12px;
+    left: 12px;
+    z-index: 1;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 82px;
+    height: 92px;
+    overflow: hidden;
+    border: 1px solid #c5c7c3;
+    border-radius: 4px;
+    color: #d7d4c9;
+    background: radial-gradient(circle at 50% 22%, #77716a, #41494a 54%, #24292c);
+}
+
+.ac-cinematic #assassin-list .ac-portrait svg {
+    display: block;
+    width: 100%;
+    height: 100%;
+    fill: none;
+}
+
+.ac-cinematic #assassin-list .ac-portrait-initials {
+    position: absolute;
+    left: 0;
+    right: 0;
+    bottom: 5px;
+    color: #e4dfd3;
+    font: 700 11px Georgia, serif;
+    letter-spacing: .18em;
+    text-align: center;
+}
+
+.ac-cinematic #assassin-list > .dossier .level-line {
+    margin-bottom: 8px;
+}
+
+.ac-cinematic #assassin-list .stat-line {
+    gap: 7px;
+}
+
+.ac-cinematic #assassin-list .personnel-compare-button {
+    min-width: 0;
+    width: auto;
+    margin: 8px 0 0 auto;
+    padding: 2px 5px;
+    background: transparent;
+    border: 1px solid transparent;
+    box-shadow: none;
+    color: #7c858a;
+    font: 11px Georgia, serif;
+    text-decoration: underline;
+}
+
+.ac-cinematic .personnel-compare-dialog {
+    background: #fbfaf7;
+    border-top: 4px solid var(--ac-red);
+}
+
+.ac-cinematic .personnel-compare-table th,
+.ac-cinematic .personnel-compare-table td {
+    font-family: Georgia, serif;
+}
+
+/* Mobile */
+@media (max-width: 1080px) {
+    .ac-cinematic .mission-overview-cards {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+    .ac-cinematic #assassin-list {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+}
+
+@media (max-width: 750px) {
+    .ac-cinematic > header {
+        padding: 0 12px;
+    }
+    .ac-cinematic > header h1 {
+        font-size: 12px;
+    }
+    .ac-cinematic > header nav > a,
+    .ac-cinematic > header nav .nav-button {
+        padding: 0 9px !important;
+        font-size: 12px !important;
+    }
+    .ac-cinematic main {
+        width: calc(100% - 24px);
+    }
+    .ac-cinematic main > .page-intro {
+        min-height: 168px;
+        padding: 20px 24px;
+    }
+    .ac-cinematic main > .page-intro::before {
+        left: 17px;
+        top: 63px;
+        height: 63px;
+    }
+    .ac-cinematic .mission-overview-heading {
+        align-items: flex-start;
+    }
+    .ac-cinematic .operations-grid {
+        grid-template-columns: 1fr;
+    }
+    .ac-cinematic #assassin-list {
+        grid-template-columns: 1fr;
+    }
+}
+
+@media (max-width: 480px) {
+    .ac-cinematic main > .page-intro h2 {
+        font-size: 33px;
+    }
+    .ac-cinematic .mission-overview {
+        padding: 12px;
+    }
+    .ac-cinematic .mission-overview-cards {
+        gap: 7px;
+    }
+    .ac-cinematic .mission-overview-card {
+        grid-template-columns: 1fr;
+        min-height: 95px;
+        padding: 11px;
+    }
+    .ac-cinematic .mission-overview-card::before {
+        display: none;
+    }
+    .ac-cinematic .mission-overview-card .mission-overview-card-label,
+    .ac-cinematic .mission-overview-card strong,
+    .ac-cinematic .mission-overview-card .mission-overview-card-hint {
+        grid-column: 1;
+    }
+    .ac-cinematic .mission-overview .mission-overview-links a {
+        min-width: 0;
+        padding: 8px;
+    }
+}

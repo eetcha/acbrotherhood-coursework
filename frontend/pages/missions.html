@@ -1,0 +1,586 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <title>
+        Missions - AC: Brotherhood Manager
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/history.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/theme.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/mission-results.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/ui-fixes.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="https://unpkg.com/leaflet@1.9.4/dist/leaflet.css"
+        integrity="sha256-p4NxAoJBhIIN+hmNHrzRCf9tD/miZyoHS5obTRR9BMY="
+        crossorigin=""
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/mission-map.css"
+    >
+    <link rel="stylesheet" href="/css/mission-overview.css">
+    <link rel="stylesheet" href="/css/cinematic-ui.css">
+    <link rel="stylesheet" href="/css/site-theme.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>
+        AC: Brotherhood Manager
+    </h1>
+
+    <nav aria-label="Main navigation">
+
+        <a href="/">
+            Home
+        </a>
+
+        <a href="/pages/brotherhood.html">
+            Brotherhood
+        </a>
+
+        <a
+            href="/pages/missions.html"
+            class="active"
+            aria-current="page"
+        >
+            Missions
+        </a>
+
+        <span id="auth-nav"></span>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section class="page-intro mission-intro">
+
+        <h2>
+            Mission Bureau
+        </h2>
+
+        <p>
+            Prepare teams, dispatch contracts and manage field consequences
+        </p>
+
+    </section>
+
+
+    <div
+        id="mission-summary"
+        class="bureau-strip"
+        aria-live="polite"
+    >
+        Loading bureau status
+    </div>
+
+
+    <div
+        id="resource-summary"
+        class="resource-summary"
+        aria-live="polite"
+    >
+        <span class="resource-summary-empty">
+            Loading mission resources
+        </span>
+    </div>
+
+
+    <section class="panel world-map-panel">
+
+        <div class="section-heading world-map-heading">
+
+            <div>
+
+                <span class="world-map-kicker">
+                    Brotherhood Network
+                </span>
+
+                <h2>
+                    Operational Map
+                </h2>
+
+            </div>
+
+
+            <div
+                class="world-map-legend"
+                aria-label="Map filters"
+            >
+
+                <button
+                    type="button"
+                    class="world-map-filter active"
+                    data-map-filter="active"
+                    aria-pressed="true"
+                >
+                    <i class="world-map-dot map-dot-active"></i>
+
+                    Active
+                </button>
+
+
+                <button
+                    type="button"
+                    class="world-map-filter active"
+                    data-map-filter="completed"
+                    aria-pressed="true"
+                >
+                    <i class="world-map-dot map-dot-completed"></i>
+
+                    Completed
+                </button>
+
+
+                <button
+                    type="button"
+                    class="world-map-filter active"
+                    data-map-filter="failed"
+                    aria-pressed="true"
+                >
+                    <i class="world-map-dot map-dot-failed"></i>
+
+                    Failed
+                </button>
+
+
+                <button
+                    type="button"
+                    class="world-map-filter active"
+                    data-map-filter="interest"
+                    aria-pressed="true"
+                >
+                    <i class="world-map-dot map-dot-interest"></i>
+
+                    Interest
+                </button>
+
+
+                <button
+                    type="button"
+                    class="world-map-filter active"
+                    data-map-filter="available"
+                    aria-pressed="true"
+                >
+                    <i class="world-map-dot map-dot-available"></i>
+
+                    Available
+                </button>
+
+            </div>
+
+        </div>
+
+
+        <div class="world-map-body">
+
+            <div
+                id="brotherhood-world-map"
+                class="brotherhood-world-map"
+                aria-label="Brotherhood operational map"
+            ></div>
+
+
+            <div
+                id="world-map-summary"
+                class="world-map-summary"
+                aria-live="polite"
+            >
+                Loading operational intelligence
+            </div>
+
+
+            <div
+                id="world-map-action-status"
+                class="world-map-action-status"
+                aria-live="polite"
+                hidden
+            ></div>
+
+        </div>
+
+    </section>
+
+
+    <div
+        id="mission-alerts"
+        aria-live="polite"
+    ></div>
+
+
+    <div class="operations-grid">
+
+        <section class="panel operations-panel">
+
+            <div class="section-heading">
+
+                <h2>
+                    Missions In-Progress
+                </h2>
+
+            </div>
+
+
+            <div
+                id="active-missions"
+                class="active-list operation-scroll"
+                aria-live="polite"
+            ></div>
+
+        </section>
+
+
+        <section
+            id="recovery-section"
+            class="panel recovery-panel"
+        >
+
+            <div class="section-heading">
+
+                <h2>
+                    Recovery
+                </h2>
+
+            </div>
+
+
+            <div
+                id="recovery-options"
+                class="recovery-list operation-scroll"
+                aria-live="polite"
+            ></div>
+
+
+            <div class="recovery-active-block">
+
+                <div class="recovery-active-heading">
+                    Active recovery operations
+                </div>
+
+
+                <div
+                    id="active-recoveries"
+                    class="recovery-list operation-scroll"
+                    aria-live="polite"
+                ></div>
+
+            </div>
+
+        </section>
+
+    </div>
+
+
+    <section class="panel mission-board-panel">
+
+        <div class="section-heading mission-board-heading">
+
+            <h2>
+                Available Contracts
+            </h2>
+
+
+            <div class="mission-board-controls">
+
+                <div class="mission-board-status">
+
+                    <strong id="mission-board-count">
+                        Loading contracts
+                    </strong>
+
+                    <span id="mission-board-clock">
+                        Waiting for pigeons
+                    </span>
+
+                </div>
+
+
+                <div
+                    class="mission-page-controls"
+                    aria-label="Contract groups"
+                >
+
+                    <button
+                        type="button"
+                        id="mission-prev-button"
+                        class="mission-page-button"
+                        aria-label="Previous contract group"
+                    >
+                        ‹
+                    </button>
+
+
+                    <span id="mission-page-label">
+                        Group 1 / 1
+                    </span>
+
+
+                    <button
+                        type="button"
+                        id="mission-next-button"
+                        class="mission-page-button"
+                        aria-label="Next contract group"
+                    >
+                        ›
+                    </button>
+
+                </div>
+
+            </div>
+
+        </div>
+
+
+        <div
+            id="mission-list"
+            class="mission-page-grid"
+            aria-live="polite"
+        ></div>
+
+    </section>
+
+
+    <section class="history-section">
+
+        <div class="history-heading">
+
+            <div>
+
+                <span class="history-label">
+                    Field archive
+                </span>
+
+                <h2>
+                    History
+                </h2>
+
+            </div>
+
+        </div>
+
+
+        <div class="history-dual-grid">
+
+            <section class="history-column">
+
+                <div class="history-column-header">
+
+                    <div>
+
+                        <span class="history-column-kicker">
+                            Contracts
+                        </span>
+
+                        <h3>
+                            Mission History
+                        </h3>
+
+                    </div>
+
+
+                    <span
+                        id="mission-history-count"
+                        class="history-column-count"
+                    >
+                        0
+                    </span>
+
+                </div>
+
+
+                <div
+                    id="mission-history"
+                    class="history-card-list history-scroll-list"
+                    aria-live="polite"
+                >
+
+                    <p class="history-empty">
+                        Loading mission history
+                    </p>
+
+                </div>
+
+            </section>
+
+
+            <section class="history-column">
+
+                <div class="history-column-header">
+
+                    <div>
+
+                        <span class="history-column-kicker">
+                            Infirmary / Search
+                        </span>
+
+                        <h3>
+                            Recovery History
+                        </h3>
+
+                    </div>
+
+
+                    <span
+                        id="recovery-history-count"
+                        class="history-column-count"
+                    >
+                        0
+                    </span>
+
+                </div>
+
+
+                <div
+                    id="recovery-history"
+                    class="history-card-list history-scroll-list"
+                    aria-live="polite"
+                >
+
+                    <p class="history-empty">
+                        Loading recovery history
+                    </p>
+
+                </div>
+
+            </section>
+
+        </div>
+
+    </section>
+
+</main>
+
+
+<div
+    id="mission-event-modal"
+    class="mission-event-modal"
+    hidden
+>
+
+    <div
+        class="mission-event-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-label="Mission field decision"
+    >
+
+        <button
+            type="button"
+            id="mission-event-close"
+            class="mission-event-close"
+            aria-label="Close mission update"
+        >
+            ×
+        </button>
+
+
+        <div
+            id="mission-event-content"
+            class="mission-event-content"
+        ></div>
+
+    </div>
+
+</div>
+
+
+<div
+    id="mission-result-modal"
+    class="mission-result-modal"
+    hidden
+>
+
+    <div
+        class="mission-result-dialog"
+        role="dialog"
+        aria-modal="true"
+        aria-labelledby="mission-result-title"
+    >
+
+        <button
+            type="button"
+            id="mission-result-close"
+            class="mission-result-close"
+            aria-label="Close mission result"
+        >
+            ×
+        </button>
+
+
+        <div
+            id="mission-result-content"
+            class="mission-result-content"
+        ></div>
+
+    </div>
+
+</div>
+
+
+<footer>
+
+    <p>
+        AC: Brotherhood manager - Web Applications coursework 2026
+    </p>
+
+    <p>
+        st88353 4402BDA
+    </p>
+
+</footer>
+
+
+<script
+    src="https://unpkg.com/leaflet@1.9.4/dist/leaflet.js"
+    integrity="sha256-20nQCchB9co0qIjJZRGuk2/Z9VM+kNiyxNV1lvTlZBo="
+    crossorigin=""
+></script>
+
+<script src="/js/campaign.js"></script>
+<script src="/js/missions.js"></script>
+<script src="/js/mission-map.js"></script>
+<script src="/js/history.js"></script>
+<script src="/js/auth.js"></script>
+
+<script src="/js/mission-overview.js"></script>
+<script src="/js/cinematic-ui.js"></script>
+    <script src="/js/site-theme.js"></script>
+</body>
+
+</html>

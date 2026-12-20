@@ -1,0 +1,599 @@
+/* -------------------------------------------------
+   HISTORY LAYOUT
+------------------------------------------------- */
+
+.history-section,
+.history-section * {
+    font-family: inherit !important;
+    box-sizing: border-box;
+}
+
+.history-section {
+    margin: 18px 0 24px;
+    overflow: hidden;
+    background: #faf9f6;
+    border: 1px solid #d7dcd8;
+    border-radius: 6px;
+    box-shadow: 0 5px 18px rgba(19, 29, 32, 0.055);
+}
+
+
+/* -------------------------------------------------
+   MAIN HEADER
+------------------------------------------------- */
+
+.history-heading {
+    position: relative;
+    display: flex;
+    align-items: center;
+    min-height: 64px;
+    padding: 14px 20px;
+    background: linear-gradient(180deg, #fcfcfa, #f3f4f1);
+    border-bottom: 1px solid #d9deda;
+}
+
+.history-heading::before {
+    content: "";
+
+    position: absolute;
+
+    left: 0;
+    top: 0;
+    bottom: 0;
+
+    width: 4px;
+
+    background: #ae2028;
+}
+
+.history-heading::after {
+    content: none;
+}
+
+.history-label {
+    display: block;
+    margin-bottom: 4px;
+    color: #88704f;
+    font-size: 11px !important;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.history-heading h2 {
+    margin: 0;
+    color: #22282b;
+    font-size: 25px !important;
+    font-weight: 700;
+    line-height: 1.2;
+}
+
+
+/* -------------------------------------------------
+   TWO COLUMNS
+------------------------------------------------- */
+
+.history-dual-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    align-items: start;
+    gap: 12px;
+    padding: 14px;
+    background: transparent;
+}
+
+.history-column {
+    min-width: 0;
+    overflow: hidden;
+    background: #fffdfa;
+    border: 1px solid #d8dcd8;
+    border-radius: 5px;
+    box-shadow: none;
+}
+
+
+/* -------------------------------------------------
+   COLUMN HEADER
+------------------------------------------------- */
+
+.history-column-header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    min-height: 64px;
+    padding: 12px 15px;
+    gap: 12px;
+    color: #263035;
+    background: #f4f5f2;
+    border-bottom: 1px solid #d9ddda;
+    border-left: 3px solid #a3222e;
+}
+
+.history-column-kicker {
+    display: block;
+    margin-bottom: 3px;
+    color: #727b7b;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: .06em;
+    text-transform: uppercase;
+}
+
+.history-column-header h3 {
+    margin: 0;
+    color: #263035;
+    font-size: 17px !important;
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+.history-column-count {
+    display: grid;
+    place-items: center;
+    flex-shrink: 0;
+    min-width: 35px;
+    height: 30px;
+    padding: 0 8px;
+    color: #454f52;
+    background: #e8ece9;
+    border: 1px solid #d0d8d2;
+    border-radius: 5px;
+    font-size: 12px !important;
+    font-weight: 750;
+}
+
+
+/* -------------------------------------------------
+   HISTORY LIST
+------------------------------------------------- */
+
+.history-scroll-list {
+    max-height: 525px;
+    overflow-y: auto;
+    overscroll-behavior: contain;
+    scrollbar-width: thin;
+    scrollbar-color: #b9c1bc #f7f8f6;
+}
+
+.history-card-list {
+    display: grid;
+    align-content: start;
+    gap: 10px;
+    padding: 12px;
+}
+
+.history-empty {
+    margin: 0;
+    padding: 22px 15px;
+    color: #69757b;
+    font-size: 13px !important;
+    line-height: 1.45;
+    text-align: center;
+}
+
+
+/* -------------------------------------------------
+   HISTORY CARD
+------------------------------------------------- */
+
+.history-card {
+    position: relative;
+    overflow: hidden;
+    background: #fffdfa;
+    border: 1px solid #d7ddda;
+    border-left: 3px solid #929d99;
+    border-radius: 5px;
+    box-shadow: none;
+}
+
+.history-card-success {
+    border-left-color: #3f7758;
+}
+
+.history-card-failed {
+    border-left-color: #b12029;
+}
+
+
+/* -------------------------------------------------
+   CARD HEADER
+------------------------------------------------- */
+
+.history-card-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: flex-start;
+    min-height: 0;
+    gap: 10px;
+    padding: 12px 13px;
+    background: #f8f9f6;
+    border-bottom: 1px solid #e0e4e0;
+}
+
+.history-card-success
+.history-card-header {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(63, 119, 88, 0.10),
+            #f2f4f1 42%
+        );
+}
+
+.history-card-failed
+.history-card-header {
+    background:
+        linear-gradient(
+            90deg,
+            rgba(177, 32, 41, 0.11),
+            #f2f3f0 42%
+        );
+}
+
+.history-card-type {
+    display: block;
+    margin-bottom: 4px;
+    color: #707b80;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: .05em;
+    text-transform: uppercase;
+}
+
+.history-card-header h4 {
+    margin: 0;
+    color: #263037;
+    font-size: 15px !important;
+    font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+
+/* -------------------------------------------------
+   STATUS BADGE
+------------------------------------------------- */
+
+.history-status {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 5px;
+    flex-shrink: 0;
+    min-width: 76px;
+    padding: 5px 7px;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+}
+
+.history-status-success {
+    background: #3f7758;
+
+    border-color: #3f7758;
+
+    color: white;
+}
+
+.history-status-success::before {
+    content: "✓";
+}
+
+.history-status-failed {
+    background: #ae2028;
+
+    border-color: #ae2028;
+
+    color: white;
+}
+
+.history-status-failed::before {
+    content: "×";
+}
+
+
+/* -------------------------------------------------
+   TEAM BAND
+------------------------------------------------- */
+
+.history-team {
+    margin: 0;
+    padding: 9px 12px;
+    background: #f0f3f0;
+    color: #556167;
+    border-bottom: 1px solid #dce2dd;
+    font-size: 12px !important;
+    line-height: 1.45;
+}
+
+.history-team strong {
+    color: #273138;
+    font-size: 12px !important;
+}
+
+
+/* -------------------------------------------------
+   DATA GRID
+------------------------------------------------- */
+
+.history-data-grid {
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    background: #fcfcfa;
+    border-bottom: 1px solid #e1e5e1;
+}
+
+.history-data-item {
+    display: flex;
+    flex-direction: column;
+    min-width: 0;
+    gap: 3px;
+    padding: 10px 12px;
+    border-right: 1px solid #e4e8e3;
+    border-bottom: 1px solid #e4e8e3;
+}
+
+.history-data-item:nth-child(2n) {
+    border-right: 0;
+}
+
+.history-data-label {
+    color: #68767a;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: .03em;
+    text-transform: uppercase;
+}
+
+.history-data-item strong {
+    color: #263037;
+    font-size: 13px !important;
+    font-weight: 700;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}
+
+
+/* -------------------------------------------------
+   OUTCOMES
+------------------------------------------------- */
+
+.history-outcomes {
+    padding: 11px 12px 12px;
+    background: #fffdfa;
+}
+
+.history-outcomes h5 {
+    margin: 0 0 8px;
+    color: #637074;
+    font-size: 10px !important;
+    font-weight: 700;
+    letter-spacing: .04em;
+    text-transform: uppercase;
+}
+
+.history-no-outcomes {
+    margin: 0;
+
+    color: #68737a;
+
+    font-size: 13px !important;
+}
+
+.history-outcome-row {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    min-height: 0;
+    gap: 8px;
+    margin-bottom: 5px;
+    padding: 7px 9px;
+    background: #f4f6f3;
+    border: 1px solid #e0e5df;
+    border-radius: 3px;
+    font-size: 12px !important;
+}
+
+.history-outcome-name {
+    min-width: 0;
+    color: #263039;
+    font-size: 12px !important;
+    font-weight: 650;
+    overflow-wrap: anywhere;
+}
+
+.history-outcome {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    flex-shrink: 0;
+    min-width: 82px;
+    gap: 4px;
+    padding: 5px 7px;
+    border: 1px solid currentColor;
+    border-radius: 3px;
+    font-size: 10px !important;
+    font-weight: 750;
+    letter-spacing: .02em;
+    text-transform: uppercase;
+}
+
+
+/* SAFE / RECOVERED */
+
+.history-outcome-good {
+    background: #e0eee5;
+
+    border-color: #4a8060;
+
+    color: #316147;
+}
+
+.history-outcome-good::before {
+    content: "✓";
+}
+
+
+/* INJURED */
+
+.history-outcome-warning {
+    background: #f4e9d8;
+
+    border-color: #ac7130;
+
+    color: #85541f;
+}
+
+.history-outcome-warning::before {
+    content: "!";
+}
+
+
+/* MISSING */
+
+.history-outcome-missing {
+    background: #efe2e3;
+
+    border-color: #985057;
+
+    color: #7c383e;
+}
+
+.history-outcome-missing::before {
+    content: "?";
+}
+
+
+/* DEAD / LOST */
+
+.history-outcome-danger {
+    background: #ae2028;
+
+    border-color: #89161d;
+
+    color: white;
+}
+
+.history-outcome-danger::before {
+    content: "×";
+}
+
+
+/* OTHER */
+
+.history-outcome-neutral {
+    background: #e7eae8;
+
+    border-color: #7d878d;
+
+    color: #596269;
+}
+
+.history-outcome-neutral::before {
+    content: "•";
+}
+
+
+/* -------------------------------------------------
+   ACTIVE RECOVERY INSIDE TOP RECOVERY PANEL
+------------------------------------------------- */
+
+.recovery-active-block {
+    margin-top: 16px;
+
+    padding-top: 14px;
+
+    border-top: 1px solid #d0d6d3;
+}
+
+.recovery-active-heading {
+    margin-bottom: 10px;
+
+    color: #59646b;
+
+    font-family: inherit !important;
+    font-size: 12px !important;
+    font-weight: 900;
+
+    letter-spacing: 0.055em;
+    text-transform: uppercase;
+}
+
+
+/* -------------------------------------------------
+   RESPONSIVE
+------------------------------------------------- */
+
+@media (max-width: 1000px) {
+
+    .history-dual-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-scroll-list {
+        max-height: none;
+    }
+
+}
+
+
+@media (max-width: 600px) {
+
+    .history-heading {
+        padding: 16px;
+    }
+
+    .history-dual-grid {
+        padding: 10px;
+
+        gap: 12px;
+    }
+
+    .history-column-header {
+        min-height: 68px;
+
+        padding: 13px 14px;
+    }
+
+    .history-column-header h3 {
+        font-size: 18px !important;
+    }
+
+    .history-card-list {
+        padding: 10px;
+    }
+
+    .history-card-header {
+        min-height: 0;
+
+        padding: 14px;
+
+        flex-direction: column;
+    }
+
+    .history-status {
+        width: 100%;
+    }
+
+    .history-data-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .history-data-item {
+        border-right: 0;
+    }
+
+    .history-outcome-row {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+    .history-outcome {
+        width: 100%;
+    }
+
+}

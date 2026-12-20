@@ -1,0 +1,226 @@
+Change 63 on 2026/09/30 by kv@kv_HP_631
+
+	FIX misalignment of mission page mission titles; UPD mission descriptions
+
+Change 62 on 2026/09/30 by kv@kv_HP_631
+
+	UPD collapsible mission briefs + improved mission intel. display
+
+Change 61 on 2026/09/30 by kv@kv_HP_631
+
+	UPD replaced direct mission hints with field briefings
+
+Change 60 on 2026/09/30 by kv@kv_HP_631
+
+	UPD tactical mission maps and team recommendations; UPD added timed recruitment board
+
+Change 59 on 2026/09/30 by kv@kv_HP_631
+
+	UPD made recovery one attempt only; UPD separated mission success from assassin survival; UPD balanced mission success %; UOD death is now available
+
+Change 58 on 2026/09/29 by kv@kv_HP_631
+
+	UPD mission timers + autoresolve; UPD rebalanced mission difficulty + lessened quick event frequency
+
+Change 57 on 2026/09/29 by kv@kv_HP_631
+
+	ADD home menu for logged in user displaying info about player's current progress; UPD home screen interface
+
+Change 56 on 2026/09/29 by kv@kv_HP_631
+
+	UPD interface brotherhood, missions
+
+Change 55 on 2026/09/28 by kv@kv_HP_631
+
+	UPD interface
+
+Change 54 on 2026/09/28 by kv@kv_HP_631
+
+	ADD mission quick events; UPd mission decisions change success chance
+
+Change 53 on 2026/09/28 by kv@kv_HP_631
+
+	UPD redesigned missions and brotherhood pages; UPD improved layout of brotherhood+missions
+
+Change 51 on 2026/09/28 by kv@kv_HP_631
+
+	ADD team mission assignments; UPD  team success and individual mission results
+
+Change 50 on 2026/09/28 by kv@kv_HP_631
+
+	ADD recovery operations; UPD treatment and rescue system
+
+Change 49 on 2026/09/28 by kv@kv_HP_631
+
+	UPD injured and missing mission results
+
+Change 48 on 2026/09/28 by kv@kv_HP_631
+
+	ADD mission success and faill
+
+Change 47 on 2026/09/28 by kv@kv_HP_631
+
+	ADD mission skills, hazards and success chance calculation
+
+Change 46 on 2026/09/28 by kv@kv_HP_631
+
+	UPD generated recruit candidates and recruitment selection
+
+Change 45 on 2026/09/28 by kv@kv_HP_631
+
+	ADD assassin classes, stats, traits and weakness
+
+Change 44 on 2026/09/28 by kv@kv_HP_631
+
+	ADD database strucrue doc
+
+Change 41 on 2026/09/28 by kv@kv_HP_631
+
+	UPD Join the Brotherhood > Open my Brotherhood when logged in
+
+Change 40 on 2026/09/28 by kv@kv_HP_631
+
+	UPD accessibility and keyboard navigation
+
+Change 39 on 2026/09/28 by kv@kv_HP_631
+
+	ADD auth.js
+
+Change 37 on 2026/09/28 by kv@kv_HP_631
+
+	ADD login status navigation; UPD show login or logout based on user session
+
+Change 36 on 2026/09/28 by kv@kv_HP_631
+
+	UPD page design and styling
+
+Change 35 on 2026/09/28 by kv@kv_HP_631
+
+	ADD app architecture
+
+Change 34 on 2026/09/28 by kv@kv_HP_631
+
+	ADD functional and nonfunctional requirements
+
+Change 33 on 2026/09/28 by kv@kv_HP_631
+
+	UPD security testing results 
+
+Change 32 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: added completed missions history; UPD: added history API route and mission history display
+
+Change 31 on 2026/09/23 by kv@kv_HP_631
+
+	ADD: security testing doc
+
+Change 30 on 2026/09/23 by kv@kv_HP_631
+
+	ADD: ignore rules for database and temporary files
+
+Change 29 on 2026/09/23 by kv@kv_HP_631
+
+	UPD homepage SEO with page title and meta tags
+
+Change 28 on 2026/09/23 by kv@kv_HP_631
+
+	ADD usability testing doc
+
+Change 27 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: + design for mobile devices
+
+Change 26 on 2026/09/23 by kv@kv_HP_631
+
+	UPD added external API for mission locations; UPD added view location button to missions page
+
+Change 25 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: added assassin levelling based on XP
+
+Change 24 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: linked assassins to user accounts; UPD: added user-specific recruitment and mission management
+
+Change 23 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: added logout and session checks; UPD: restricted brotherhood and missions pages to logged-in users
+
+Change 22 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: user login and session management; UPD: login form to database
+
+Change 21 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: + user registration; UPD: + password hashing and account validation; UPD: connected registration form to database
+
+Change 20 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: added users table; UPD: installed password hashing and session packages
+
+Change 19 on 2026/09/23 by kv@kv_HP_631
+
+	UPD main menu texts
+
+Change 18 on 2026/09/23 by kv@kv_HP_631
+
+	UPD main menu texts
+
+Change 17 on 2026/09/23 by kv@kv_HP_631
+
+	UPD: added mission completion; UPD: added XP rewards and assassin status update; UPD: added active missions section
+
+Change 13 on 2026/09/22 by kv@kv_HP_631
+
+	UPD: added mission assignment; ADD: assignments table; UPD: added assignment route and assassin selection
+
+Change 12 on 2026/09/22 by kv@kv_HP_631
+
+	ADD: show missions from database; UPD: added missions table and API route; UPD: missions page shows saved missions
+
+Change 11 on 2026/09/22 by kv@kv_HP_631
+
+	ADD: display recruits from database
+	UPD:  recruitment routes
+	UPD: brotherhood page
+
+Change 10 on 2026/09/22 by kv@kv_HP_631
+
+	ADD SQLite structure
+
+Change 9 on 2026/09/22 by kv@kv_HP_631
+
+	ADD SQlite DB setup
+
+Change 8 on 2026/09/22 by kv@kv_HP_631
+
+	ADD express server
+
+Change 7 on 2026/09/22 by kv@kv_HP_631
+
+	ADD sign up page
+
+Change 6 on 2026/09/22 by kv@kv_HP_631
+
+	ADD login page
+
+Change 5 on 2026/09/22 by kv@kv_HP_631
+
+	ADD barebones missions page
+
+Change 4 on 2026/09/22 by kv@kv_HP_631
+
+	ADD example assassnis; brotherhood page
+
+Change 3 on 2026/09/22 by kv@kv_HP_631
+
+	ADD folder backend, docs, frontend; MOVE index.html; ADD init homepage style
+
+Change 2 on 2026/09/22 by kv@kv_HP_631
+
+	ADD initial homepage structure
+
+Change 1 on 2026/09/22 by kv@kv_HP_631
+
+	ADD project requirements, description, tech reqs, planned todo
+

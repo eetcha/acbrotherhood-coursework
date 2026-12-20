@@ -1,0 +1,838 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="AC: Brotherhood Manager is a web application where users recruit assassins, manage a Brotherhood network and complete missions"
+    >
+
+    <meta
+        name="robots"
+        content="index, follow"
+    >
+
+    <title>
+        AC: Brotherhood Manager
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/css/style.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/theme.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/ui-fixes.css"
+    >
+
+    <link
+        rel="stylesheet"
+        href="/css/activity.css"
+    >
+    <link rel="stylesheet" href="/css/site-theme.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>
+        AC: Brotherhood Manager
+    </h1>
+
+    <nav
+        id="main-nav"
+        data-auth-only="true"
+        aria-label="Main navigation"
+        hidden
+    >
+
+        <a href="/">
+            Home
+        </a>
+
+        <a href="/pages/brotherhood.html">
+            Brotherhood
+        </a>
+
+        <a href="/pages/missions.html">
+            Missions
+        </a>
+
+        <span id="auth-nav"></span>
+
+    </nav>
+
+</header>
+
+
+<main>
+
+    <section
+        id="guest-home"
+        class="guest-home home-hero"
+    >
+
+        <div class="home-hero-copy">
+
+            <span class="eyebrow">
+                Brotherhood Bureau
+            </span>
+
+            <h2>
+                Benvenuti nella Confraternita degli Assassini
+            </h2>
+
+            <p>
+                Recruit Assassins, gather intelligence and send
+                Brotherhood teams across the Mediterranean
+            </p>
+
+            <a
+                id="home-action"
+                class="home-action"
+                href="/pages/login.html"
+            >
+                Join the Brotherhood
+            </a>
+
+        </div>
+
+
+        <div
+            class="home-hero-mark"
+            aria-hidden="true"
+        >
+
+            <img
+                class="home-hero-insignia"
+                src="/assets/assassin-insignia.png"
+                alt=""
+            >
+
+        </div>
+
+
+        <div class="home-features">
+
+            <article class="home-feature">
+
+                <span class="home-feature-number">
+                    01
+                </span>
+
+                <h3>
+                    Recruit
+                </h3>
+
+                <p>
+                    Build a Brotherhood with different classes,
+                    traits and weaknesses
+                </p>
+
+            </article>
+
+
+            <article class="home-feature">
+
+                <span class="home-feature-number">
+                    02
+                </span>
+
+                <h3>
+                    Investigate
+                </h3>
+
+                <p>
+                    Gather Intel, Supplies and equipment through
+                    the Brotherhood Network
+                </p>
+
+            </article>
+
+
+            <article class="home-feature">
+
+                <span class="home-feature-number">
+                    03
+                </span>
+
+                <h3>
+                    Dispatch
+                </h3>
+
+                <p>
+                    Prepare teams and deal with changing conditions
+                    during missions
+                </p>
+
+            </article>
+
+        </div>
+
+    </section>
+
+
+    <section
+        id="player-home"
+        hidden
+    >
+
+        <div class="profile-header home-profile-header">
+
+            <div class="profile-identification">
+
+                <div class="profile-label">
+                    Brotherhood Record
+                </div>
+
+                <h2 id="profile-name">
+                    Assassin
+                </h2>
+
+                <p>
+                    Personnel, field record and intelligence network
+                </p>
+
+            </div>
+
+
+            <div
+                class="profile-sigil-frame"
+                aria-hidden="true"
+            >
+
+                <img
+                    class="profile-sigil"
+                    src="/assets/assassin-insignia.png"
+                    alt=""
+                >
+
+            </div>
+
+        </div>
+
+
+        <div
+            class="profile-actions"
+            aria-label="Home sections"
+        >
+
+            <a
+                href="#bureau-view"
+                id="bureau-tab"
+                class="active"
+            >
+                Bureau
+            </a>
+
+            <a
+                href="#network-view"
+                id="network-tab"
+            >
+                Network
+            </a>
+
+        </div>
+
+
+        <section id="bureau-view">
+
+            <section
+                class="record-grid home-record-grid"
+                aria-label="Player statistics"
+            >
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ◇
+                    </span>
+
+                    <span class="record-label">
+                        Missions resolved
+                    </span>
+
+                    <strong
+                        class="record-value"
+                        id="profile-missions"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ✓
+                    </span>
+
+                    <span class="record-label">
+                        Success rate
+                    </span>
+
+                    <strong
+                        class="record-value"
+                        id="profile-success-rate"
+                    >
+                        -
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ◆
+                    </span>
+
+                    <span class="record-label">
+                        Brotherhood
+                    </span>
+
+                    <strong
+                        class="record-value"
+                        id="profile-recruits"
+                    >
+                        0 / 12
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        †
+                    </span>
+
+                    <span class="record-label">
+                        Casualties
+                    </span>
+
+                    <strong
+                        class="record-value"
+                        id="profile-casualties"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+            </section>
+
+
+            <div class="profile-grid home-profile-grid">
+
+                <section class="profile-panel">
+
+                    <div class="profile-panel-header">
+                        Mission record
+                    </div>
+
+                    <div class="profile-panel-body">
+
+                        <div class="profile-data-line">
+
+                            <span>
+                                Successful
+                            </span>
+
+                            <strong id="profile-success">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="profile-data-line">
+
+                            <span>
+                                Failed
+                            </span>
+
+                            <strong id="profile-failed">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="profile-data-line">
+
+                            <span>
+                                Active missions
+                            </span>
+
+                            <strong id="profile-active">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+
+                <section class="profile-panel">
+
+                    <div class="profile-panel-header">
+                        Personnel
+                    </div>
+
+                    <div class="profile-panel-body">
+
+                        <div class="profile-data-line">
+
+                            <span>
+                                Available
+                            </span>
+
+                            <strong id="profile-available">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="profile-data-line">
+
+                            <span>
+                                Busy
+                            </span>
+
+                            <strong id="profile-busy">
+                                0
+                            </strong>
+
+                        </div>
+
+
+                        <div class="profile-data-line">
+
+                            <span>
+                                Injured / Missing
+                            </span>
+
+                            <strong id="profile-recovery-needed">
+                                0
+                            </strong>
+
+                        </div>
+
+                    </div>
+
+                </section>
+
+            </div>
+
+
+            <section class="activity-panel">
+
+                <div class="activity-heading">
+
+                    <div>
+
+                        <span class="activity-kicker">
+                            Bureau log
+                        </span>
+
+                        <h2>
+                            Recent Activity
+                        </h2>
+
+                    </div>
+
+
+                    <a
+                        class="activity-archive-link"
+                        href="/pages/missions.html"
+                    >
+                        Open mission archive
+                    </a>
+
+                </div>
+
+
+                <div
+                    id="recent-activity"
+                    class="activity-list"
+                    aria-live="polite"
+                >
+                    <div class="activity-loading">
+                        Loading recent activity
+                    </div>
+                </div>
+
+            </section>
+
+        </section>
+
+
+        <section
+            id="network-view"
+            hidden
+        >
+
+            <section class="campaign-panel campaign-console">
+
+                <div class="campaign-console-header">
+
+                    <div>
+
+                        <span class="campaign-kicker">
+                            Main investigation
+                        </span>
+
+                        <h2 id="campaign-title">
+                            The Apple remains hidden
+                        </h2>
+
+                    </div>
+
+
+                    <div class="campaign-progress-number">
+
+                        <strong id="campaign-progress-text">
+                            0%
+                        </strong>
+
+                        <span>
+                            Trail resolved
+                        </span>
+
+                    </div>
+
+                </div>
+
+
+                <p class="campaign-copy">
+                    Network Intel unlocks contracts and successful
+                    campaign missions reveal the next lead
+                </p>
+
+
+                <div class="campaign-goal-row">
+
+                    <span>
+                        Brotherhood
+                    </span>
+
+                    <div class="campaign-goal-line"></div>
+
+                    <strong>
+                        Apple of Eden
+                    </strong>
+
+                </div>
+
+
+                <div class="campaign-progress-track">
+
+                    <div
+                        id="campaign-progress-fill"
+                        class="campaign-progress-fill"
+                    ></div>
+
+                </div>
+
+
+                <div class="campaign-console-bottom">
+
+                    <div
+                        id="campaign-status"
+                        class="campaign-status"
+                    >
+                        0 of 5 campaign clues recovered
+                    </div>
+
+
+                    <div class="campaign-objective-card">
+
+                        <span>
+                            Current lead
+                        </span>
+
+                        <strong id="campaign-objective">
+                            Establishing intelligence network
+                        </strong>
+
+                    </div>
+
+                </div>
+
+
+                <div
+                    id="campaign-clues"
+                    class="campaign-clue-grid"
+                >
+                    Loading campaign
+                </div>
+
+            </section>
+
+
+            <section
+                class="record-grid network-record-grid"
+                aria-label="Network resources"
+            >
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ◉
+                    </span>
+
+                    <span class="record-label">
+                        Intel
+                    </span>
+
+                    <strong
+                        id="network-intel"
+                        class="record-value"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ▣
+                    </span>
+
+                    <span class="record-label">
+                        Supplies
+                    </span>
+
+                    <strong
+                        id="network-supplies"
+                        class="record-value"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ◎
+                    </span>
+
+                    <span class="record-label">
+                        Contacts
+                    </span>
+
+                    <strong
+                        id="network-contact-count"
+                        class="record-value"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ⇄
+                    </span>
+
+                    <span class="record-label">
+                        Active jobs
+                    </span>
+
+                    <strong
+                        id="network-job-count-home"
+                        class="record-value"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+
+                <article class="record-item">
+
+                    <span class="record-icon">
+                        ▲
+                    </span>
+
+                    <span class="record-label">
+                        Training Manuals
+                    </span>
+
+                    <strong
+                        id="network-training-manuals"
+                        class="record-value"
+                    >
+                        0
+                    </strong>
+
+                </article>
+
+            </section>
+
+
+            <section class="panel">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Bureau Upgrades
+                    </h2>
+
+                </div>
+
+
+                <div
+                    id="bureau-upgrades"
+                    class="bureau-upgrade-grid"
+                >
+                    Loading upgrades
+                </div>
+
+            </section>
+
+
+            <section class="panel">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Mission Equipment
+                    </h2>
+
+                </div>
+
+
+                <div
+                    id="network-resources"
+                    class="network-resource-grid"
+                >
+                    Loading equipment
+                </div>
+
+            </section>
+
+
+            <section class="panel">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Safe Network Operations
+                    </h2>
+
+                    <span
+                        id="network-board-clock"
+                        class="network-board-clock"
+                    >
+                        Board refresh pending
+                    </span>
+
+                </div>
+
+
+                <div
+                    id="home-network-jobs"
+                    class="mission-card-grid network-job-grid"
+                >
+                    Loading operations
+                </div>
+
+            </section>
+
+
+            <section class="panel">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Active Network Operations
+                    </h2>
+
+                </div>
+
+
+                <div
+                    id="home-network-active-jobs"
+                    class="active-list operation-scroll"
+                >
+                    Loading active operations
+                </div>
+
+            </section>
+
+
+            <section class="panel">
+
+                <div class="section-heading">
+
+                    <h2>
+                        Contacts
+                    </h2>
+
+                </div>
+
+
+                <div
+                    id="network-contacts"
+                    class="profile-grid network-contact-grid"
+                >
+                    Loading contacts
+                </div>
+
+            </section>
+
+        </section>
+
+    </section>
+
+</main>
+
+
+<footer>
+
+    <p>
+        AC: Brotherhood manager - Web Applications coursework 2026
+    </p>
+
+    <p>
+        st88353 4402BDA
+    </p>
+
+</footer>
+
+
+<script src="/js/campaign.js"></script>
+<script src="/js/home.js"></script>
+<script src="/js/activity.js"></script>
+<script src="/js/auth.js"></script>
+
+    <script src="/js/site-theme.js"></script>
+</body>
+
+</html>

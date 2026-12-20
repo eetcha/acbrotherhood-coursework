@@ -1,0 +1,710 @@
+/* AC: Brotherhood Manager - shared visual theme                 */
+/* Load this LAST on every page, after cinematic-ui.css if used */
+
+:root {
+    --site-ink: #20262a;
+    --site-muted: #626d73;
+    --site-paper: #faf9f6;
+    --site-panel: #fffdfa;
+    --site-line: #d9dbd8;
+    --site-red: #9f1d28;
+    --site-red-dark: #751923;
+    --site-dark: #182024;
+    --site-shadow: 0 7px 23px rgba(24, 31, 34, .075);
+    --site-font: "Segoe UI", system-ui, -apple-system, BlinkMacSystemFont, Arial, sans-serif;
+    --site-heading-font: Bahnschrift, "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+}
+
+/* Restore the ORIGINAL fonts, even where cinematic-ui.css used
+   explicit Georgia font shorthand declarations. */
+body.ac-site,
+body.ac-site *:not(svg):not(svg *) {
+    font-family: var(--site-font) !important;
+}
+
+body.ac-site :is(h1, h2, h3, h4, h5, h6,
+    .eyebrow, .ac-eyebrow, .section-kicker, .record-label,
+    .profile-label, .contract-type, .contract-location,
+    .status-label, .strategy-heading, .operation-type,
+    .network-operation-type, .network-contact-top, .campaign-kicker,
+    .mission-overview-card-label, .class-composition-label) {
+    font-family: var(--site-heading-font) !important;
+}
+
+body.ac-site {
+    color: var(--site-ink);
+    background: linear-gradient(165deg, #eceeed 0%, #f2f1ee 51%, #e6e8e6 100%);
+    font-size: 14px;
+    line-height: 1.5;
+}
+
+body.ac-site :is(button, input, select, textarea) {
+    font-family: var(--site-font) !important;
+}
+
+body.ac-site :is(input, select, textarea):focus-visible,
+body.ac-site :is(button, a):focus-visible {
+    outline: 2px solid var(--site-red);
+    outline-offset: 2px;
+}
+
+/* Shared header, on Home, Missions, Brotherhood, Network and Auth */
+body.ac-site > header {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    gap: 20px;
+    min-height: 64px;
+    padding: 10px 26px;
+    background: linear-gradient(105deg, #171e22, #232b2f 68%, #181e22);
+    color: #f4f3f0;
+    border: 0;
+    border-bottom: 2px solid var(--site-red);
+    box-shadow: 0 4px 14px rgba(12, 17, 19, .17);
+}
+
+body.ac-site > header::after {
+    display: none;
+}
+
+body.ac-site > header h1 {
+    display: flex;
+    align-items: center;
+    gap: 11px;
+    margin: 0;
+    color: #f4f4ef;
+    font-size: 18px;
+    font-weight: 700;
+    letter-spacing: .035em;
+    text-transform: none;
+}
+
+body.ac-site > header h1::before {
+    content: "◆";
+    width: auto;
+    height: auto;
+    display: inline;
+    flex-shrink: 0;
+    background: transparent;
+    clip-path: none;
+    color: #ce424b;
+    font-size: 17px;
+    transform: rotate(45deg);
+}
+
+body.ac-site > header > nav {
+    display: flex;
+    align-items: center;
+    flex-wrap: wrap;
+    gap: 3px;
+    width: auto;
+    min-height: 0;
+    margin: 0;
+    padding: 3px;
+    border: 1px solid #40484b;
+    border-radius: 5px;
+    background: #171d21;
+    box-shadow: none;
+}
+
+body.ac-site > header > nav[hidden] {
+    display: none !important;
+}
+
+body.ac-site > header > nav > a,
+body.ac-site > header > nav .nav-button,
+body.ac-site > header > nav #auth-nav > a {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    min-width: 0 !important;
+    height: auto !important;
+    min-height: 37px;
+    padding: 8px 13px !important;
+    margin: 0;
+    border: 0;
+    border-radius: 4px;
+    background: transparent;
+    color: #ced4d7 !important;
+    font-size: 13px !important;
+    font-weight: 600 !important;
+    letter-spacing: 0;
+    text-decoration: none;
+    box-shadow: none;
+}
+
+body.ac-site > header > nav > a:hover,
+body.ac-site > header > nav .nav-button:hover,
+body.ac-site > header > nav #auth-nav > a:hover,
+body.ac-site > header > nav > a.active,
+body.ac-site > header > nav > a[aria-current="page"] {
+    color: #fff !important;
+    background: #30383c !important;
+}
+
+body.ac-site > header > nav > a.active,
+body.ac-site > header > nav > a[aria-current="page"] {
+    box-shadow: inset 0 -2px var(--site-red);
+}
+
+body.ac-site > header > nav > a::after,
+body.ac-site > header > nav .nav-button::after {
+    display: none;
+    content: none;
+}
+
+body.ac-site #auth-nav,
+body.ac-site .nav-form {
+    margin: 0;
+}
+
+body.ac-site main {
+    width: min(1400px, calc(100% - 48px)) !important;
+    max-width: 1400px !important;
+    margin: 0 auto !important;
+    padding: 26px 0 64px !important;
+}
+
+/* Shared illustrated title block on other pages; Missions and
+   Brotherhood already have a title block from cinematic-ui.css. */
+body.ac-site main > .page-intro,
+body.ac-site.ac-auth main .auth-intro {
+    position: relative;
+    min-height: 166px;
+    margin: 0 0 21px;
+    padding: 26px 32px;
+    display: flex;
+    flex-direction: column;
+    align-items: flex-start;
+    justify-content: center;
+    border: 0;
+    border-radius: 5px;
+    isolation: isolate;
+    overflow: hidden;
+    background-image:
+        linear-gradient(90deg, rgba(248,247,243,.99) 0%,
+                             rgba(248,247,243,.97) 32%,
+                             rgba(248,247,243,.58) 65%,
+                             rgba(248,247,243,.10) 100%),
+        url('/assets/renaissance-skyline.svg');
+    background-size: cover;
+    background-position: center center;
+    background-repeat: no-repeat;
+}
+
+body.ac-site main > .page-intro::before,
+body.ac-site.ac-auth main .auth-intro::before {
+    content: "";
+    position: absolute;
+    left: 20px;
+    top: 25%;
+    bottom: 25%;
+    width: 4px;
+    height: auto;
+    border-radius: 3px;
+    background: var(--site-red);
+}
+
+body.ac-site main > .page-intro::after {
+    display: none;
+}
+
+body.ac-site main > .page-intro :is(h2, p, .ac-eyebrow),
+body.ac-site.ac-auth main .auth-intro :is(h2, p) {
+    margin-left: 7px;
+}
+
+body.ac-site main > .page-intro h2,
+body.ac-site.ac-auth main .auth-intro h2 {
+    margin-top: 0;
+    margin-bottom: 7px;
+    font-size: clamp(29px, 3.4vw, 43px);
+    font-weight: 700;
+    line-height: 1.16;
+    letter-spacing: -.025em;
+    color: #22282b;
+}
+
+body.ac-site main > .page-intro p,
+body.ac-site.ac-auth main .auth-intro p {
+    margin-top: 0;
+    margin-bottom: 0;
+    font-size: 14px;
+    color: #647078;
+}
+
+body.ac-site .ac-eyebrow {
+    margin-bottom: 7px;
+    color: #857963;
+    font-size: 11px;
+    font-weight: 700;
+    letter-spacing: .2em;
+    text-transform: uppercase;
+}
+
+/* Panel family, without changing grids, filters or application logic */
+body.ac-site :is(.panel, .history-section, .profile-panel, .activity-panel,
+    .campaign-panel, .network-operation-card, .network-contact-card,
+    .bureau-upgrade-card, .mission-overview) {
+    border-color: var(--site-line);
+    border-radius: 6px;
+    box-shadow: var(--site-shadow);
+}
+
+body.ac-site :is(.panel, .history-section, .profile-panel, .activity-panel) {
+    background: var(--site-paper);
+}
+
+body.ac-site :is(.section-heading, .history-heading, .profile-panel-header,
+    .activity-heading, .network-heading-row) {
+    border-bottom-color: var(--site-line);
+}
+
+body.ac-site :is(.section-heading h2, .history-heading h2,
+    .profile-panel-header h2, .activity-heading h2,
+    .network-heading-row h2) {
+    color: #22282b;
+    font-weight: 700;
+}
+
+/* Existing Missions overview remains functional */
+body.ac-site.ac-missions .mission-overview .mission-overview-links a,
+body.ac-site.ac-missions .mission-overview .mission-overview-card {
+    font-family: var(--site-font) !important;
+}
+
+body.ac-site.ac-missions .mission-overview-card strong {
+    font-size: 28px;
+    font-weight: 750;
+}
+
+body.ac-site.ac-missions .mission-overview-resource-heading strong {
+    font-weight: 700;
+}
+
+/* Home welcome page - one balanced layout, without a second watermark. */
+body.ac-site.ac-home #guest-home.home-hero:not([hidden]) {
+    box-sizing: border-box;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: stretch;
+    gap: 38px;
+    width: 100%;
+    max-width: none;
+    min-height: 590px;
+    margin: 8px 0 0;
+    padding: 58px clamp(22px, 5vw, 76px) 42px;
+    overflow: hidden;
+    border: 1px solid #d3d5cf;
+    border-radius: 8px;
+    color: var(--site-ink);
+    background-color: #f5f3ed;
+    background-image:
+        linear-gradient(105deg,
+            rgba(250,249,246,.98) 0%,
+            rgba(250,249,246,.95) 40%,
+            rgba(250,249,246,.82) 70%,
+            rgba(250,249,246,.64) 100%),
+        url('/assets/renaissance-skyline.svg');
+    background-position: center, center;
+    background-repeat: no-repeat;
+    background-size: cover;
+    box-shadow: var(--site-shadow);
+}
+
+/* The original page already has an insignia in the site header. */
+body.ac-site.ac-home #guest-home.home-hero::before,
+body.ac-site.ac-home #guest-home.home-hero::after,
+body.ac-site.ac-home #guest-home .home-hero-mark {
+    display: none !important;
+    content: none !important;
+}
+
+body.ac-site.ac-home #guest-home .home-hero-copy {
+    box-sizing: border-box;
+    width: min(100%, 740px);
+    max-width: 740px;
+    margin: 0 auto;
+    position: relative;
+    z-index: 1;
+    text-align: center;
+}
+
+body.ac-site.ac-home #guest-home .home-hero-copy::before {
+    content: "";
+    display: block;
+    width: 46px;
+    height: 3px;
+    margin: 0 auto 18px;
+    border-radius: 3px;
+    background: var(--site-red);
+}
+
+body.ac-site.ac-home #guest-home .eyebrow {
+    display: block;
+    margin: 0 0 11px;
+    color: #785726 !important;
+    font-size: 12px;
+    font-weight: 700;
+    letter-spacing: .16em;
+    text-transform: uppercase;
+}
+
+body.ac-site.ac-home #guest-home h2 {
+    max-width: 720px;
+    margin: 0 auto 15px;
+    color: #1d252a !important;
+    font-size: clamp(34px, 4vw, 55px);
+    font-weight: 750;
+    line-height: 1.13;
+    letter-spacing: -.035em;
+    text-wrap: balance;
+    text-shadow: none;
+}
+
+body.ac-site.ac-home #guest-home .home-hero-copy > p {
+    max-width: 590px;
+    margin: 0 auto;
+    color: #48575f !important;
+    font-size: 16px;
+    line-height: 1.6;
+    text-shadow: none;
+}
+
+body.ac-site.ac-home #guest-home a.home-action {
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    width: auto;
+    min-height: 44px;
+    margin: 23px auto 0;
+    padding: 10px 21px;
+    color: #fff !important;
+    background: #a51f2b;
+    border: 1px solid #8f1923;
+    border-radius: 5px;
+    font-size: 14px;
+    font-weight: 700;
+    text-decoration: none;
+    box-shadow: 0 4px 10px rgba(95,24,29,.13);
+}
+
+body.ac-site.ac-home #guest-home a.home-action:hover {
+    background: #861a24;
+    border-color: #761720;
+}
+
+body.ac-site.ac-home #guest-home .home-features {
+    box-sizing: border-box;
+    display: grid;
+    grid-template-columns: repeat(3, minmax(0, 1fr));
+    gap: 16px;
+    width: 100%;
+    margin: 0;
+    position: relative;
+    z-index: 1;
+}
+
+body.ac-site.ac-home #guest-home .home-feature {
+    box-sizing: border-box;
+    min-width: 0;
+    margin: 0;
+    padding: 21px 22px 23px;
+    background: rgba(255,255,255,.93);
+    border: 1px solid #d9dcd7;
+    border-top: 3px solid #aa2933;
+    border-radius: 6px;
+    box-shadow: 0 3px 12px rgba(29,39,43,.05);
+    color: #243036;
+    text-align: left;
+}
+
+body.ac-site.ac-home #guest-home .home-feature-number {
+    display: block;
+    margin: 0 0 9px;
+    color: #8a642f !important;
+    font-size: 12px;
+    font-weight: 750;
+}
+
+body.ac-site.ac-home #guest-home .home-feature h3 {
+    margin: 0 0 9px;
+    color: #1c272c !important;
+    font-size: 17px;
+    font-weight: 750;
+    line-height: 1.3;
+    text-shadow: none;
+}
+
+body.ac-site.ac-home #guest-home .home-feature p {
+    margin: 0;
+    color: #526169 !important;
+    font-size: 13px;
+    line-height: 1.55;
+    text-shadow: none;
+}
+
+body.ac-site.ac-home .home-profile-header,
+body.ac-site.ac-home .profile-header {
+    border: 1px solid #354044;
+    border-radius: 7px 7px 0 0;
+    background: linear-gradient(108deg, #182024, #283135);
+    color: #f5f5f2;
+    box-shadow: var(--site-shadow);
+}
+
+body.ac-site.ac-home .profile-actions {
+    border-color: #354044;
+    background: #182024;
+}
+
+body.ac-site.ac-home :is(.record-item, .network-stat-card) {
+    border: 1px solid var(--site-line);
+    border-radius: 6px;
+    background: #fbfaf8;
+    box-shadow: 0 3px 11px rgba(24,31,34,.045);
+}
+
+body.ac-site.ac-home :is(.record-value, .network-stat-value) {
+    color: #242a2d;
+    font-weight: 750;
+}
+
+/* Network page, including legacy stand-alone Network route */
+body.ac-site.ac-network .bureau-strip,
+body.ac-site.ac-network #network-status {
+    padding: 15px 20px;
+    margin-bottom: 18px;
+    border: 1px solid #384448;
+    border-left: 4px solid var(--site-red);
+    border-radius: 5px;
+    color: #f3f3f0;
+    background: linear-gradient(100deg, #182024, #273136);
+}
+
+body.ac-site.ac-network .record-item {
+    background: var(--site-paper);
+    border: 1px solid var(--site-line);
+    border-radius: 6px;
+}
+
+/* Login/Register: full-width themed intro and a centered compact form */
+body.ac-site.ac-auth main.auth-page {
+    width: min(1120px, calc(100% - 48px)) !important;
+    max-width: 1120px !important;
+    padding: 26px 0 64px !important;
+}
+
+body.ac-site.ac-auth main .auth-intro {
+    margin-bottom: 24px;
+}
+
+body.ac-site.ac-auth main .auth-card {
+    width: min(540px, 100%);
+    margin: 0 auto;
+    padding: 27px;
+    border: 1px solid var(--site-line);
+    border-top: 3px solid var(--site-red);
+    border-radius: 6px;
+    background: var(--site-paper);
+    box-shadow: var(--site-shadow);
+}
+
+body.ac-site.ac-auth main .auth-form {
+    display: grid;
+    gap: 15px;
+}
+
+body.ac-site.ac-auth main .auth-field label {
+    display: block;
+    margin-bottom: 6px;
+    color: #343e43;
+    font-size: 13px;
+    font-weight: 700;
+}
+
+body.ac-site.ac-auth main .auth-input-row {
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+    width: 100%;
+}
+
+body.ac-site.ac-auth main .auth-input-row input,
+body.ac-site.ac-auth main .auth-field input {
+    width: 100%;
+    min-width: 0;
+    min-height: 43px;
+    margin: 0;
+    padding: 9px 11px;
+    border: 1px solid #c8cecb;
+    border-radius: 4px;
+    color: #242c30;
+    background: white;
+    font-size: 14px;
+}
+
+body.ac-site.ac-auth main .auth-input-row > button[type="button"] {
+    flex: 0 0 auto;
+    min-height: 43px;
+    min-width: 65px;
+    margin: 0;
+    padding: 7px 11px;
+    font-size: 12px;
+}
+
+body.ac-site.ac-auth main .auth-submit {
+    justify-self: start;
+    min-height: 41px;
+    min-width: 115px;
+    margin-top: 3px;
+}
+
+body.ac-site.ac-auth main .auth-switch {
+    margin-top: 20px;
+    font-size: 13px;
+    color: var(--site-muted);
+}
+
+body.ac-site.ac-auth main .auth-switch a {
+    color: var(--site-red);
+}
+
+/* Fallback if an older Login/Register HTML file is still installed */
+body.ac-site.ac-auth main.auth-page > h2 {
+    margin: 18px 0 5px;
+    font-size: 34px;
+    font-weight: 700;
+}
+
+body.ac-site.ac-auth main.auth-page > p {
+    color: var(--site-muted);
+}
+
+body.ac-site.ac-auth main.auth-page > section:not(.auth-card) {
+    max-width: 540px;
+    margin: 24px auto;
+    padding: 24px;
+    border: 1px solid var(--site-line);
+    border-top: 3px solid var(--site-red);
+    border-radius: 6px;
+    background: var(--site-paper);
+    box-shadow: var(--site-shadow);
+}
+
+/* Shared footer and responsive breakpoints */
+body.ac-site > footer {
+    margin-top: 24px;
+    border-top: 1px solid #cfd4d1;
+    background: #e5e8e6;
+    color: #58656c;
+}
+
+body.ac-site > footer p {
+    color: inherit;
+    font-size: 12px;
+}
+
+@media (max-width: 850px) {
+    body.ac-site.ac-home #guest-home.home-hero {
+        min-height: 0;
+        padding: 42px 28px 30px;
+        gap: 28px;
+    }
+
+    body.ac-site.ac-home #guest-home .home-features {
+        gap: 10px;
+    }
+}
+
+@media (max-width: 650px) {
+    body.ac-site.ac-home #guest-home.home-hero {
+        padding: 35px 19px 22px;
+        gap: 25px;
+    }
+
+    body.ac-site.ac-home #guest-home h2 {
+        font-size: clamp(30px, 8vw, 40px);
+    }
+
+    body.ac-site.ac-home #guest-home .home-features {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    body.ac-site.ac-home #guest-home .home-feature {
+        padding: 15px 17px;
+    }
+}
+
+@media (max-width: 850px) {
+    body.ac-site > header {
+        padding: 9px 15px;
+        flex-wrap: wrap;
+        gap: 8px;
+    }
+
+    body.ac-site > header > nav {
+        max-width: 100%;
+    }
+
+    body.ac-site main {
+        width: calc(100% - 28px) !important;
+    }
+
+    body.ac-site main > .page-intro,
+    body.ac-site.ac-auth main .auth-intro {
+        min-height: 145px;
+        padding: 22px 26px;
+    }
+}
+
+@media (max-width: 560px) {
+    body.ac-site > header h1 {
+        font-size: 16px;
+    }
+
+    body.ac-site > header > nav > a,
+    body.ac-site > header > nav .nav-button,
+    body.ac-site > header > nav #auth-nav > a {
+        padding: 7px 9px !important;
+        font-size: 12px !important;
+    }
+
+    body.ac-site main,
+    body.ac-site.ac-auth main.auth-page {
+        width: calc(100% - 22px) !important;
+        padding-top: 15px !important;
+    }
+
+    body.ac-site main > .page-intro,
+    body.ac-site.ac-auth main .auth-intro {
+        padding: 20px 23px;
+    }
+
+    body.ac-site main > .page-intro::before,
+    body.ac-site.ac-auth main .auth-intro::before {
+        left: 13px;
+    }
+
+    body.ac-site.ac-auth main .auth-card {
+        padding: 18px;
+    }
+}
+/* Keep hidden application sections hidden */
+
+body.ac-site #guest-home[hidden],
+body.ac-site #player-home[hidden],
+body.ac-site #bureau-view[hidden],
+body.ac-site #network-view[hidden],
+body.ac-site #main-nav[hidden] {
+    display: none !important;
+}
+
+/* The welcome page must not appear for logged-in users */
+
+body.ac-site.ac-home:has(#auth-nav form[action="/logout"]) #guest-home {
+    display: none !important;
+}

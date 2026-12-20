@@ -1,0 +1,626 @@
+/* -------------------------------------------------
+   OPERATIONAL MAP
+------------------------------------------------- */
+
+.world-map-panel,
+.world-map-panel * {
+    box-sizing: border-box;
+    font-family: inherit;
+}
+
+
+.world-map-panel {
+    margin-bottom: 22px;
+    overflow: hidden;
+}
+
+
+/* -------------------------------------------------
+   HEADER
+------------------------------------------------- */
+
+.world-map-heading {
+    align-items: center;
+}
+
+
+.world-map-heading > div:first-child {
+    min-width: 190px;
+}
+
+
+.world-map-kicker {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #a72129;
+
+    font-size: 11px;
+
+    font-weight: 900;
+
+    letter-spacing: 0.07em;
+
+    text-transform: uppercase;
+}.world-map-heading h2 {
+    margin: 0;
+    color: #242a2e;
+    font-family: Bahnschrift, "Segoe UI Semibold", "Segoe UI", Arial, sans-serif;
+    font-size: clamp(20px, 2.4vw, 27px);
+    font-weight: 700;
+    line-height: 1.25;
+}
+
+
+/* -------------------------------------------------
+   FILTERS
+------------------------------------------------- */.world-map-legend {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: flex-end;
+    align-items: center;
+    gap: 6px;
+}.world-map-filter {
+    min-height: 34px;
+    margin: 0;
+    padding: 7px 10px;
+    display: inline-flex;
+    align-items: center;
+    justify-content: center;
+    gap: 7px;
+    background: #f6f7f5;
+    color: #53616a;
+    border: 1px solid #d3d9d5;
+    border-radius: 5px;
+    box-shadow: none;
+    font-size: 12px;
+    font-weight: 600;
+    line-height: 1.15;
+    cursor: pointer;
+    transition: background 120ms ease, border-color 120ms ease, color 120ms ease;
+}.world-map-filter:hover {
+    background: #ffffff;
+    border-color: #a9b6af;
+    color: #26333a;
+    transform: none;
+}.world-map-filter.active {
+    background: #e7eeea;
+    color: #203d31;
+    border-color: #adc4b6;
+    box-shadow: inset 0 -2px #63866e;
+}.world-map-filter.disabled {
+    background: #f3f4f1;
+    color: #929b9f;
+    border-color: #e1e4e0;
+    opacity: 0.6;
+}
+
+
+.world-map-filter.disabled
+.world-map-dot {
+    filter: grayscale(1);
+
+    opacity: 0.45;
+}
+
+
+.world-map-filter:focus-visible {
+    outline: 2px solid #b52029;
+
+    outline-offset: 2px;
+}
+
+
+/* -------------------------------------------------
+   FILTER DOTS
+------------------------------------------------- */.world-map-dot {
+    width: 10px;
+    height: 10px;
+    display: inline-block;
+    flex: 0 0 10px;
+    border: 2px solid #ffffff;
+    border-radius: 50%;
+    box-shadow: 0 0 0 1px rgba(30, 38, 43, .25);
+}
+
+
+.map-dot-active {
+    background: #b52029;
+}
+
+
+.map-dot-completed {
+    background: #3f7758;
+}
+
+
+.map-dot-failed {
+    background: #8c343b;
+}
+
+
+.map-dot-interest {
+    background: #b88948;
+}
+
+
+.map-dot-available {
+    background: #67747c;
+}
+
+
+/* -------------------------------------------------
+   MAP BODY
+------------------------------------------------- */.world-map-body {
+    padding: 14px;
+    background: #f5f6f3;
+}.brotherhood-world-map {
+    width: 100%;
+    height: 405px;
+    overflow: hidden;
+    background: #d9ddda;
+    border: 1px solid #b8c1bc;
+    border-radius: 5px;
+    box-shadow: inset 0 0 0 1px rgba(255,255,255,.3);
+}
+
+
+/* -------------------------------------------------
+   MAP SUMMARY
+------------------------------------------------- */.world-map-summary {
+    margin-top: 11px;
+    display: grid;
+    grid-template-columns: repeat(5, minmax(0, 1fr));
+    gap: 8px;
+}.world-map-summary-item {
+    min-width: 0;
+    min-height: 57px;
+    padding: 10px 12px;
+    display: flex;
+    align-items: center;
+    gap: 9px;
+    background: #ffffff;
+    border: 1px solid #d7ded9;
+    border-left: 3px solid #8d343b;
+    border-radius: 4px;
+    color: #5b696f;
+}.world-map-summary-item strong {
+    color: #263036;
+    font-size: 20px;
+    font-weight: 750;
+    line-height: 1;
+    font-variant-numeric: tabular-nums;
+}.world-map-summary-item span {
+    font-size: 12px;
+    font-weight: 600;
+}.world-map-filter-empty {
+    grid-column: 1 / -1;
+    width: 100%;
+    padding: 12px 14px;
+    background: #f1f3f0;
+    color: #6c777d;
+    border: 1px dashed #c4cbc6;
+    border-radius: 4px;
+    font-size: 13px;
+    text-align: center;
+}
+
+
+/* -------------------------------------------------
+   ACTION STATUS
+------------------------------------------------- */.world-map-action-status {
+    margin-top: 10px;
+    padding: 10px 12px;
+    border: 1px solid #cad8ce;
+    border-left: 3px solid #3f7758;
+    border-radius: 4px;
+    background: #eef4ef;
+    color: #315c43;
+    font-size: 12px;
+    font-weight: 650;
+}
+
+
+.world-map-action-status[hidden] {
+    display: none;
+}
+
+
+.world-map-action-error {
+    background: #f5e8e9;
+
+    border-color: #dfc4c6;
+
+    border-left-color: #ae2028;
+
+    color: #81353a;
+}
+
+
+.world-map-action-success {
+    background: #eef4ef;
+
+    border-color: #cad8ce;
+
+    border-left-color: #3f7758;
+
+    color: #315c43;
+}
+
+
+/* -------------------------------------------------
+   LEAFLET CONTROLS
+------------------------------------------------- */
+
+.brotherhood-world-map
+.leaflet-control-zoom
+a {
+    color: #1b2329;
+
+    font-family: inherit;
+}
+
+
+/* -------------------------------------------------
+   POPUP
+------------------------------------------------- */.brotherhood-world-map .leaflet-popup-content-wrapper {
+    overflow: hidden;
+    border-radius: 6px;
+    border-top: 3px solid #9f1d28;
+    background: #fcfcfa;
+    box-shadow: 0 10px 30px rgba(0,0,0,.22);
+}.brotherhood-world-map .leaflet-popup-content {
+    width: 350px !important;
+    max-width: 350px;
+    max-height: min(66vh, 520px);
+    overflow-y: auto;
+    margin: 0;
+    font-family: inherit;
+    scrollbar-color: #b4beba #f1f2ef;
+}.world-map-popup-content {
+    padding: 17px;
+    color: #293238;
+}
+
+
+.world-map-popup-kicker {
+    display: block;
+
+    margin-bottom: 4px;
+
+    color: #a72129;
+
+    font-size: 10px;
+
+    font-weight: 900;
+
+    letter-spacing: 0.07em;
+
+    text-transform: uppercase;
+}.world-map-popup-content h3 {
+    margin: 0 0 13px;
+    color: #20282d;
+    font-size: 19px;
+    line-height: 1.25;
+    overflow-wrap: anywhere;
+}
+
+
+/* -------------------------------------------------
+   POPUP STATS
+------------------------------------------------- */.world-map-popup-stats {
+    margin-bottom: 12px;
+    display: flex;
+    flex-wrap: wrap;
+    gap: 6px;
+}.world-map-popup-stats span {
+    padding: 5px 8px;
+    background: #eef1ee;
+    color: #5d676d;
+    border: 1px solid #d7ddd8;
+    border-radius: 4px;
+    font-size: 11px;
+}
+
+
+.world-map-popup-stats b {
+    color: #1d252a;
+}
+
+
+/* -------------------------------------------------
+   CONTACT
+------------------------------------------------- */.world-map-popup-contacts {
+    margin-bottom: 12px;
+    padding: 10px 11px;
+    background: #f4efe6;
+    border-left: 3px solid #b88948;
+    border-radius: 0 4px 4px 0;
+    color: #574b3e;
+    font-size: 12px;
+    line-height: 1.45;
+}
+
+
+/* -------------------------------------------------
+   MISSIONS IN POPUP
+------------------------------------------------- */.world-map-popup-missions {
+    display: grid;
+    gap: 7px;
+}.world-map-popup-mission {
+    padding: 10px;
+    display: grid;
+    grid-template-columns: 16px minmax(0, 1fr) auto;
+    gap: 8px;
+    align-items: center;
+    background: #f6f7f5;
+    border: 1px solid #e0e5e0;
+    border-radius: 4px;
+}.world-map-popup-mission:first-child {
+    border-top: 1px solid #e0e5e0;
+}
+
+
+.map-mission-symbol {
+    font-size: 13px;
+
+    font-weight: 900;
+
+    text-align: center;
+}
+
+
+.world-map-popup-mission-info {
+    min-width: 0;
+}.world-map-popup-mission-info strong {
+    display: block;
+    color: #242d33;
+    font-size: 12px;
+    line-height: 1.35;
+    overflow-wrap: anywhere;
+}.world-map-popup-mission-info small {
+    display: block;
+    margin-top: 3px;
+    color: #65757d;
+    font-size: 11px;
+    line-height: 1.35;
+}
+
+
+/* -------------------------------------------------
+   MISSION STATE COLOURS
+------------------------------------------------- */
+
+.map-mission-active {
+    color: #b52029;
+}
+
+
+.map-mission-completed {
+    color: #3f7758;
+}
+
+
+.map-mission-failed {
+    color: #8c343b;
+}
+
+
+.map-mission-interest {
+    color: #b88948;
+}
+
+
+.map-mission-available {
+    color: #67747c;
+}
+
+
+/* -------------------------------------------------
+   VIEW BUTTON
+------------------------------------------------- */.map-jump-button {
+    min-width: 68px;
+    min-height: 31px;
+    margin: 0;
+    padding: 6px 9px;
+    background: #263239;
+    color: #fff;
+    border: 1px solid #263239;
+    border-radius: 4px;
+    box-shadow: none;
+    font-size: 11px;
+    font-weight: 650;
+    line-height: 1.2;
+    white-space: nowrap;
+    cursor: pointer;
+}.map-jump-button:hover {
+    background: #981f2c;
+    border-color: #981f2c;
+    color: #fff;
+    transform: none;
+}
+
+
+/* -------------------------------------------------
+   TARGET HIGHLIGHT
+
+   Used when View contract/history/operation
+   takes user to the matching item
+------------------------------------------------- */
+
+.map-focus-target {
+    position: relative;
+
+    z-index: 4;
+
+    animation:
+        map-focus-pulse
+        0.75s
+        ease
+        3;
+
+    outline:
+        3px solid
+        rgba(
+            174,
+            32,
+            40,
+            0.78
+        ) !important;
+
+    outline-offset:
+        3px;
+}
+
+
+@keyframes map-focus-pulse {
+
+    0% {
+        box-shadow:
+            0 0 0 0
+            rgba(
+                174,
+                32,
+                40,
+                0.42
+            );
+    }
+
+    50% {
+        box-shadow:
+            0 0 0 9px
+            rgba(
+                174,
+                32,
+                40,
+                0.10
+            );
+    }
+
+    100% {
+        box-shadow:
+            0 0 0 0
+            rgba(
+                174,
+                32,
+                40,
+                0
+            );
+    }
+
+}
+
+
+/* -------------------------------------------------
+   MAP ERROR
+------------------------------------------------- */
+
+.world-map-error {
+    height: 100%;
+
+    display: grid;
+
+    place-items: center;
+
+    color: #667078;
+
+    font-size: 13px;
+}
+
+
+/* -------------------------------------------------
+   RESPONSIVE
+------------------------------------------------- */
+
+@media (max-width: 900px) {
+
+    .world-map-heading {
+        align-items: flex-start;
+
+        flex-direction: column;
+    }
+
+
+    .world-map-legend {
+        width: 100%;
+
+        justify-content: flex-start;
+    }
+
+}
+
+
+@media (max-width: 650px) {
+
+    .world-map-body {
+        padding: 10px;
+    }
+
+
+    .brotherhood-world-map {
+        height: 325px;
+    }
+
+
+    .world-map-filter {
+        flex:
+            1 1
+            calc(
+                50% - 7px
+            );
+    }
+
+
+    .world-map-summary {
+        grid-template-columns: repeat(2, minmax(0, 1fr));
+    }
+
+
+    .brotherhood-world-map
+    .leaflet-popup-content {
+        width: min(280px, calc(100vw - 74px)) !important;
+        max-width: min(280px, calc(100vw - 74px));
+    }
+
+
+    .world-map-popup-mission {
+        grid-template-columns:
+            16px
+            minmax(0, 1fr);
+
+        align-items: start;
+    }
+
+
+    .map-jump-button {
+        grid-column:
+            2;
+
+        width: 100%;
+
+        margin-top: 4px;
+    }
+
+}
+
+/* Keep summary counts readable on mid-size screens */
+@media (min-width: 651px) and (max-width: 1000px) {
+    .world-map-summary {
+        grid-template-columns: repeat(3, minmax(0, 1fr));
+    }
+}
+
+/* Preserve visible keyboard focus on map actions */
+.map-jump-button:focus-visible,
+.world-map-filter:focus-visible {
+    outline: 2px solid #a32029;
+    outline-offset: 2px;
+}
+
+.world-map-popup-more {
+    padding: 9px 11px;
+    color: #65747a;
+    font-size: 12px;
+    text-align: center;
+}

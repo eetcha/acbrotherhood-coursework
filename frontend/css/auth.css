@@ -1,0 +1,147 @@
+
+/* -------------------------------------------------
+   LOGIN AND REGISTER
+------------------------------------------------- */
+
+main.auth-page {
+    width: min(560px, calc(100% - 32px));
+    margin: 0 auto;
+    padding: 50px 0 70px;
+}
+
+.auth-intro {
+    margin-bottom: 22px;
+}
+
+.auth-intro h2 {
+    margin: 0 0 6px;
+    font-size: 30px;
+    line-height: 1.2;
+}
+
+.auth-intro p {
+    margin: 0;
+    color: #66717a;
+    font-size: 14px;
+}
+
+.auth-card {
+    padding: 26px;
+    background: #fbfbf8;
+    border: 1px solid #cbd1cf;
+    border-top: 4px solid #ae2028;
+    border-radius: 6px;
+    box-shadow: 0 7px 20px rgba(12, 18, 22, 0.07);
+}
+
+.auth-form {
+    margin: 0;
+    display: grid;
+    gap: 18px;
+}
+
+.auth-field {
+    min-width: 0;
+}
+
+.auth-field label {
+    display: block;
+    margin-bottom: 7px;
+    color: #242b30;
+    font-size: 14px;
+    font-weight: 700;
+}
+
+.auth-input-row {
+    width: 100%;
+    display: flex;
+    align-items: stretch;
+    gap: 8px;
+}
+
+.auth-input-row input {
+    min-width: 0;
+    width: 100%;
+    min-height: 44px;
+    flex: 1 1 auto;
+    margin: 0;
+    font-size: 15px;
+}
+
+.auth-input-row button[type="button"] {
+    flex: 0 0 auto;
+    min-width: 68px;
+    min-height: 44px;
+    align-self: stretch;
+    margin: 0;
+    padding: 8px 12px;
+    white-space: nowrap;
+    font-size: 13px;
+}
+
+.auth-submit {
+    justify-self: start;
+    min-width: 120px;
+    min-height: 42px;
+    margin-top: 2px;
+}
+
+.auth-form #auth-form-message {
+    margin: 0;
+    padding: 10px 12px;
+    background: #f8e8e9;
+    color: #8f2028;
+    border-left: 3px solid #ae2028;
+    border-radius: 3px;
+    font-size: 13px;
+}
+
+.auth-form #auth-form-message.is-success {
+    background: #e4f0e6;
+    color: #285b3b;
+    border-left-color: #3f7758;
+}
+
+.auth-form #auth-form-message[hidden] {
+    display: none;
+}
+
+.auth-field-hint {
+    margin: 6px 0 0;
+    color: #68737a;
+    font-size: 12px;
+    line-height: 1.35;
+}
+
+.auth-field-hint.is-valid {
+    color: #356348;
+}
+
+.auth-field-hint.is-invalid {
+    color: #9a2028;
+}
+
+.auth-switch {
+    margin: 20px 0 0;
+    color: #576168;
+    font-size: 14px;
+}
+
+.auth-switch a {
+    color: #9f1d22;
+    font-weight: 700;
+}
+
+@media (max-width: 550px) {
+    main.auth-page {
+        padding-top: 28px;
+    }
+
+    .auth-card {
+        padding: 18px;
+    }
+
+    .auth-intro h2 {
+        font-size: 26px;
+    }
+}

@@ -1,0 +1,334 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="Manage Brotherhood contacts, intelligence and safe network operations"
+    >
+
+    <title>
+        Network | AC: Brotherhood Manager
+    </title>
+
+    <link
+        rel="stylesheet"
+        href="/css/style.css"
+    >
+    <link rel="stylesheet" href="/css/site-theme.css">
+</head>
+
+<body>
+
+<header>
+
+    <h1>
+        AC: Brotherhood Manager
+    </h1>
+
+    <nav aria-label="Main navigation">
+
+        <a href="/">
+            Home
+        </a>
+
+        <a href="/pages/brotherhood.html">
+            Brotherhood
+        </a>
+
+        <a href="/pages/missions.html">
+            Missions
+        </a>
+
+        <a href="/pages/network.html">
+            Network
+        </a>
+
+        <span id="auth-nav"></span>
+
+    </nav>
+
+</header>
+
+<main>
+
+    <section class="page-intro">
+
+        <h2>
+            Brotherhood Network
+        </h2>
+
+        <p>
+            Send safe field assignments, gather resources and investigate contacts
+        </p>
+
+    </section>
+
+    <div
+        class="bureau-strip"
+        id="network-status"
+    >
+        <strong>Network</strong>. Loading operations
+    </div>
+
+    <section
+        class="record-grid network-record-grid"
+        aria-label="Network summary"
+    >
+
+        <div class="record-item">
+            <span class="record-label">
+                Intel
+            </span>
+
+            <strong
+                class="record-value"
+                id="intel-total"
+            >
+                0
+            </strong>
+        </div>
+
+        <div class="record-item">
+            <span class="record-label">
+                Supplies
+            </span>
+
+            <strong
+                class="record-value"
+                id="supplies-total"
+            >
+                0
+            </strong>
+        </div>
+
+        <div class="record-item">
+            <span class="record-label">
+                Active contacts
+            </span>
+
+            <strong
+                class="record-value"
+                id="contact-count"
+            >
+                0
+            </strong>
+        </div>
+
+        <div class="record-item">
+            <span class="record-label">
+                Network jobs
+            </span>
+
+            <strong
+                class="record-value"
+                id="network-job-count"
+            >
+                0
+            </strong>
+        </div>
+
+        <div class="record-item">
+            <span class="record-label">
+                Investigations
+            </span>
+
+            <strong
+                class="record-value"
+                id="investigation-count"
+            >
+                0 / 3
+            </strong>
+        </div>
+
+        <div class="record-item">
+            <span class="record-label">
+                Campaign
+            </span>
+
+            <strong
+                class="record-value"
+                id="campaign-progress"
+            >
+                0%
+            </strong>
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            <h2>
+                Network Operations
+            </h2>
+        </div>
+
+        <div class="network-note">
+            These assignments are safe. Assassins cannot be injured, missing or killed during Network Operations
+        </div>
+
+        <div
+            class="mission-card-grid"
+            id="network-jobs"
+            aria-live="polite"
+        >
+            <p>
+                Loading network operations
+            </p>
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            <h2>
+                Operations In-Progress
+            </h2>
+        </div>
+
+        <div
+            class="active-list operation-scroll"
+            id="active-network-jobs"
+            aria-live="polite"
+        >
+            Loading active network operations
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            <h2>
+                Active Contacts
+            </h2>
+        </div>
+
+        <div
+            class="assassin-grid"
+            id="network-contacts"
+        >
+            <p>
+                Loading contacts
+            </p>
+        </div>
+
+    </section>
+
+    <section class="profile-panel campaign-panel">
+
+        <div class="profile-panel-header">
+            Campaign. Apple of Eden
+        </div>
+
+        <div class="profile-panel-body">
+
+            <h3
+                class="campaign-title"
+                id="campaign-title"
+            >
+                The Apple remains hidden
+            </h3>
+
+            <p
+                class="campaign-copy"
+                id="campaign-copy"
+            >
+                Gather intelligence through Brotherhood operations and investigate contacts
+            </p>
+
+            <div
+                class="campaign-status"
+                id="campaign-status"
+            >
+                0 of 3 investigations completed
+            </div>
+
+        </div>
+
+    </section>
+
+    <section class="panel">
+
+        <div class="section-heading">
+            <h2>
+                Resources
+            </h2>
+        </div>
+
+        <div class="profile-panel-body">
+
+            <div class="profile-data-line">
+                <span>
+                    Intel
+                </span>
+
+                <strong>
+                    Used for contact investigations
+                </strong>
+            </div>
+
+            <div class="profile-data-line">
+                <span>
+                    Supplies
+                </span>
+
+                <strong>
+                    Collected for Brotherhood operations
+                </strong>
+            </div>
+
+            <div class="profile-data-line">
+                <span>
+                    Combat missions
+                </span>
+
+                <strong>
+                    +1 / +2 / +3 Intel on success
+                </strong>
+            </div>
+
+            <div class="profile-data-line">
+                <span>
+                    Network operations
+                </span>
+
+                <strong>
+                    Safe Intel and Supply rewards
+                </strong>
+            </div>
+
+        </div>
+
+    </section>
+
+</main>
+
+<footer>
+
+    <p>
+        AC: Brotherhood manager - Web Applications coursework 2026
+    </p>
+
+    <p>
+        st88353 4402BDA
+    </p>
+
+</footer>
+
+<script src="/js/auth.js"></script>
+<script src="/js/network.js"></script>
+
+    <script src="/js/site-theme.js"></script>
+</body>
+
+</html>
