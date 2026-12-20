@@ -1,0 +1,947 @@
+Change 1 by kv@kv_HP_631 on 2026/09/22 09:54:06
+
+	ADD project requirements, description, tech reqs, planned todo
+
+Affected files ...
+
+... //webApp88353/project.md#1 add
+
+Change 2 by kv@kv_HP_631 on 2026/09/22 10:07:50
+
+	ADD initial homepage structure
+
+Affected files ...
+
+... //webApp88353/index.html#1 add
+
+Change 3 by kv@kv_HP_631 on 2026/09/22 19:42:39
+
+	ADD folder backend, docs, frontend; MOVE index.html; ADD init homepage style
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#1 add
+... //webApp88353/frontend/index.html#1 add
+
+Change 4 by kv@kv_HP_631 on 2026/09/22 20:14:16
+
+	ADD example assassnis; brotherhood page
+
+Affected files ...
+
+... //webApp88353/frontend/pages/brotherhood.html#1 add
+
+Change 5 by kv@kv_HP_631 on 2026/09/22 20:14:55
+
+	ADD barebones missions page
+
+Affected files ...
+
+... //webApp88353/frontend/pages/missions.html#1 add
+
+Change 6 by kv@kv_HP_631 on 2026/09/22 20:15:04
+
+	ADD login page
+
+Affected files ...
+
+... //webApp88353/frontend/pages/login.html#1 add
+
+Change 7 by kv@kv_HP_631 on 2026/09/22 20:15:18
+
+	ADD sign up page
+
+Affected files ...
+
+... //webApp88353/frontend/pages/register.html#1 add
+Change 8 by kv@kv_HP_631 on 2026/09/22 20:15:58
+
+	ADD express server
+
+Affected files ...
+
+... //webApp88353/backend/package-lock.json#1 add
+... //webApp88353/backend/package.json#1 add
+... //webApp88353/backend/server.js#1 add
+
+Change 9 by kv@kv_HP_631 on 2026/09/22 20:21:36
+
+	ADD SQlite DB setup
+
+Affected files ...
+
+... //webApp88353/backend/package-lock.json#2 edit
+... //webApp88353/backend/package.json#2 edit
+... //webApp88353/backend/server.js#2 edit
+
+Change 10 by kv@kv_HP_631 on 2026/09/22 20:22:47
+
+	ADD SQLite structure
+
+Affected files ...
+
+... //webApp88353/backend/database.js#1 add
+
+Change 11 by kv@kv_HP_631 on 2026/09/22 20:38:51
+
+	ADD: display recruits from database
+	UPD:  recruitment routes
+	UPD: brotherhood page
+
+Affected files ...
+
+... //webApp88353/backend/server.js#3 edit
+... //webApp88353/frontend/js/brotherhood.js#1 add
+... //webApp88353/frontend/pages/brotherhood.html#2 edit
+
+Change 12 by kv@kv_HP_631 on 2026/09/22 22:31:57
+
+	ADD: show missions from database; UPD: added missions table and API route; UPD: missions page shows saved missions
+
+Affected files ...
+
+... //webApp88353/backend/database.js#2 edit
+... //webApp88353/backend/server.js#4 edit
+... //webApp88353/frontend/js/missions.js#1 add
+... //webApp88353/frontend/pages/missions.html#2 edit
+
+Change 13 by kv@kv_HP_631 on 2026/09/22 22:56:28
+
+	UPD: added mission assignment; ADD: assignments table; UPD: added assignment route and assassin selection
+
+Affected files ...
+
+... //webApp88353/backend/database.js#3 edit
+... //webApp88353/backend/server.js#5 edit
+... //webApp88353/frontend/js/missions.js#2 edit
+... //webApp88353/frontend/pages/brotherhood.html#3 edit
+
+Change 17 by kv@kv_HP_631 on 2026/09/23 12:27:29
+
+	UPD: added mission completion; UPD: added XP rewards and assassin status update; UPD: added active missions section
+
+Affected files ...
+
+... //webApp88353/backend/server.js#6 edit
+... //webApp88353/frontend/js/missions.js#3 edit
+... //webApp88353/frontend/pages/missions.html#3 edit
+
+Change 18 by kv@kv_HP_631 on 2026/09/23 12:32:20
+
+	UPD main menu texts
+
+Affected files ...
+
+... //webApp88353/frontend/index.html#2 edit
+
+Change 19 by kv@kv_HP_631 on 2026/09/23 12:39:28
+
+	UPD main menu texts
+
+Affected files ...
+
+... //webApp88353/frontend/index.html#3 edit
+
+Change 20 by kv@kv_HP_631 on 2026/09/23 12:39:36
+
+	UPD: added users table; UPD: installed password hashing and session packages
+
+Affected files ...
+
+... //webApp88353/backend/database.js#4 edit
+... //webApp88353/backend/package-lock.json#3 edit
+... //webApp88353/backend/package.json#3 edit
+
+Change 21 by kv@kv_HP_631 on 2026/09/23 12:49:16
+
+	UPD: + user registration; UPD: + password hashing and account validation; UPD: connected registration form to database
+
+Affected files ...
+
+... //webApp88353/backend/server.js#7 edit
+... //webApp88353/frontend/pages/register.html#2 edit
+
+Change 22 by kv@kv_HP_631 on 2026/09/23 13:38:29
+
+	UPD: user login and session management; UPD: login form to database
+
+Affected files ...
+
+... //webApp88353/backend/server.js#8 edit
+... //webApp88353/frontend/pages/login.html#2 edit
+... //webApp88353/frontend/pages/register.html#3 edit
+
+Change 23 by kv@kv_HP_631 on 2026/09/23 13:46:00
+
+	UPD: added logout and session checks; UPD: restricted brotherhood and missions pages to logged-in users
+
+Affected files ...
+
+... //webApp88353/backend/server.js#9 edit
+... //webApp88353/frontend/pages/brotherhood.html#4 edit
+... //webApp88353/frontend/pages/missions.html#4 edit
+
+Change 24 by kv@kv_HP_631 on 2026/09/23 13:53:25
+
+	UPD: linked assassins to user accounts; UPD: added user-specific recruitment and mission management
+
+Affected files ...
+
+... //webApp88353/backend/database.js#5 edit
+... //webApp88353/backend/server.js#10 edit
+
+Change 25 by kv@kv_HP_631 on 2026/09/23 13:58:57
+
+	UPD: added assassin levelling based on XP
+
+Affected files ...
+
+... //webApp88353/backend/server.js#11 edit
+
+Change 26 by kv@kv_HP_631 on 2026/09/23 20:38:06
+
+	UPD added external API for mission locations; UPD added view location button to missions page
+
+Affected files ...
+
+... //webApp88353/backend/server.js#12 edit
+... //webApp88353/frontend/js/missions.js#4 edit
+
+Change 27 by kv@kv_HP_631 on 2026/09/23 20:40:49
+
+	UPD: + design for mobile devices
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#2 edit
+
+Change 28 by kv@kv_HP_631 on 2026/09/23 20:49:43
+
+	ADD usability testing doc
+
+Affected files ...
+
+... //webApp88353/docs/usability-testing.md#1 add
+
+Change 29 by kv@kv_HP_631 on 2026/09/23 20:52:31
+
+	UPD homepage SEO with page title and meta tags
+
+Affected files ...
+
+... //webApp88353/frontend/index.html#4 edit
+
+Change 30 by kv@kv_HP_631 on 2026/09/23 20:57:40
+
+	ADD: ignore rules for database and temporary files
+
+Affected files ...
+
+... //webApp88353/.p4ignore#1 add
+
+Change 31 by kv@kv_HP_631 on 2026/09/23 20:58:02
+
+	ADD: security testing doc
+
+Affected files ...
+
+... //webApp88353/docs/security-testing.md#1 add
+
+Change 32 by kv@kv_HP_631 on 2026/09/23 21:04:36
+
+	UPD: added completed missions history; UPD: added history API route and mission history display
+
+Affected files ...
+
+... //webApp88353/backend/server.js#13 edit
+... //webApp88353/frontend/js/missions.js#5 edit
+... //webApp88353/frontend/pages/missions.html#5 edit
+
+Change 33 by kv@kv_HP_631 on 2026/09/28 10:20:06
+
+	UPD security testing results 
+
+Affected files ...
+
+... //webApp88353/docs/security-testing.md#2 edit
+
+Change 34 by kv@kv_HP_631 on 2026/09/28 10:22:54
+
+	ADD functional and nonfunctional requirements
+
+Affected files ...
+
+... //webApp88353/docs/requirements.md#1 add
+
+Change 35 by kv@kv_HP_631 on 2026/09/28 10:24:07
+
+	ADD app architecture
+
+Affected files ...
+
+... //webApp88353/docs/architecture.md#1 add
+
+Change 36 by kv@kv_HP_631 on 2026/09/28 10:25:57
+
+	UPD page design and styling
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#3 edit
+
+Change 37 by kv@kv_HP_631 on 2026/09/28 10:32:03
+
+	ADD login status navigation; UPD show login or logout based on user session
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#4 edit
+... //webApp88353/frontend/index.html#5 edit
+... //webApp88353/frontend/pages/brotherhood.html#5 edit
+... //webApp88353/frontend/pages/login.html#3 edit
+... //webApp88353/frontend/pages/missions.html#6 edit
+... //webApp88353/frontend/pages/register.html#4 edit
+
+Change 39 by kv@kv_HP_631 on 2026/09/28 11:02:11
+
+	ADD auth.js
+
+Affected files ...
+
+... //webApp88353/frontend/js/auth.js#1 add
+
+Change 40 by kv@kv_HP_631 on 2026/09/28 11:02:34
+
+	UPD accessibility and keyboard navigation
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#5 edit
+... //webApp88353/frontend/index.html#6 edit
+... //webApp88353/frontend/pages/brotherhood.html#6 edit
+... //webApp88353/frontend/pages/login.html#4 edit
+... //webApp88353/frontend/pages/missions.html#7 edit
+... //webApp88353/frontend/pages/register.html#5 edit
+
+Change 41 by kv@kv_HP_631 on 2026/09/28 11:04:20
+
+	UPD Join the Brotherhood > Open my Brotherhood when logged in
+
+Affected files ...
+
+... //webApp88353/frontend/index.html#7 edit
+... //webApp88353/frontend/js/auth.js#2 edit
+
+Change 44 by kv@kv_HP_631 on 2026/09/28 13:00:10
+
+	ADD database strucrue doc
+
+Affected files ...
+
+... //webApp88353/docs/database-structure.md#1 add
+
+Change 45 by kv@kv_HP_631 on 2026/09/28 14:41:33
+
+	ADD assassin classes, stats, traits and weakness
+
+Affected files ...
+
+... //webApp88353/backend/database.js#6 edit
+... //webApp88353/backend/server.js#14 edit
+... //webApp88353/frontend/js/brotherhood.js#2 edit
+
+Change 46 by kv@kv_HP_631 on 2026/09/28 15:30:51
+
+	UPD generated recruit candidates and recruitment selection
+
+Affected files ...
+
+... //webApp88353/backend/server.js#15 edit
+... //webApp88353/frontend/js/brotherhood.js#3 edit
+... //webApp88353/frontend/pages/brotherhood.html#7 edit
+
+Change 47 by kv@kv_HP_631 on 2026/09/28 16:13:00
+
+	ADD mission skills, hazards and success chance calculation
+
+Affected files ...
+
+... //webApp88353/backend/database.js#7 edit
+... //webApp88353/backend/server.js#16 edit
+... //webApp88353/frontend/js/missions.js#6 edit
+
+Change 48 by kv@kv_HP_631 on 2026/09/28 16:45:59
+
+	ADD mission success and faill
+
+Affected files ...
+
+... //webApp88353/backend/server.js#17 edit
+... //webApp88353/frontend/js/missions.js#7 edit
+... //webApp88353/frontend/pages/missions.html#8 edit
+
+Change 49 by kv@kv_HP_631 on 2026/09/28 17:16:53
+
+	UPD injured and missing mission results
+
+Affected files ...
+
+... //webApp88353/backend/database.js#8 edit
+... //webApp88353/backend/server.js#18 edit
+... //webApp88353/frontend/js/missions.js#8 edit
+
+Change 50 by kv@kv_HP_631 on 2026/09/28 17:49:03
+
+	ADD recovery operations; UPD treatment and rescue system
+
+Affected files ...
+
+... //webApp88353/backend/database.js#9 edit
+... //webApp88353/backend/server.js#19 edit
+... //webApp88353/frontend/js/missions.js#9 edit
+... //webApp88353/frontend/pages/missions.html#9 edit
+
+Change 51 by kv@kv_HP_631 on 2026/09/28 18:01:34
+
+	ADD team mission assignments; UPD  team success and individual mission results
+
+Affected files ...
+
+... //webApp88353/backend/database.js#10 edit
+... //webApp88353/backend/server.js#20 edit
+... //webApp88353/frontend/js/missions.js#10 edit
+
+Change 53 by kv@kv_HP_631 on 2026/09/28 18:42:26
+
+	UPD redesigned missions and brotherhood pages; UPD improved layout of brotherhood+missions
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#6 edit
+... //webApp88353/frontend/js/brotherhood.js#4 edit
+... //webApp88353/frontend/pages/brotherhood.html#8 edit
+... //webApp88353/frontend/pages/missions.html#10 edit
+
+Change 54 by kv@kv_HP_631 on 2026/09/28 18:42:29
+
+	ADD mission quick events; UPd mission decisions change success chance
+
+Affected files ...
+
+... //webApp88353/backend/database.js#11 edit
+... //webApp88353/backend/server.js#21 edit
+... //webApp88353/frontend/js/missions.js#11 edit
+
+Change 55 by kv@kv_HP_631 on 2026/09/28 20:26:34
+
+	UPD interface
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#7 edit
+... //webApp88353/frontend/js/brotherhood.js#5 edit
+... //webApp88353/frontend/js/missions.js#12 edit
+... //webApp88353/frontend/pages/brotherhood.html#9 edit
+... //webApp88353/frontend/pages/missions.html#11 edit
+
+Change 56 by kv@kv_HP_631 on 2026/09/29 13:02:43
+
+	UPD interface brotherhood, missions
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#8 edit
+... //webApp88353/frontend/js/brotherhood.js#6 edit
+... //webApp88353/frontend/js/missions.js#13 edit
+... //webApp88353/frontend/pages/brotherhood.html#10 edit
+... //webApp88353/frontend/pages/missions.html#12 edit
+
+Change 57 by kv@kv_HP_631 on 2026/09/29 15:07:57
+
+	ADD home menu for logged in user displaying info about player's current progress; UPD home screen interface
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#9 edit
+... //webApp88353/frontend/index.html#8 edit
+... //webApp88353/frontend/js/home.js#1 add
+
+Change 58 by kv@kv_HP_631 on 2026/09/29 17:44:50
+
+	UPD mission timers + autoresolve; UPD rebalanced mission difficulty + lessened quick event frequency
+
+Affected files ...
+
+... //webApp88353/backend/database.js#12 edit
+... //webApp88353/backend/server.js#22 edit
+... //webApp88353/frontend/js/missions.js#14 edit
+
+Change 59 by kv@kv_HP_631 on 2026/09/30 13:09:54
+
+	UPD made recovery one attempt only; UPD separated mission success from assassin survival; UPD balanced mission success %; UOD death is now available
+
+Affected files ...
+
+... //webApp88353/backend/database.js#13 edit
+... //webApp88353/backend/server.js#23 edit
+... //webApp88353/frontend/index.html#9 edit
+... //webApp88353/frontend/js/brotherhood.js#7 edit
+... //webApp88353/frontend/js/home.js#2 edit
+... //webApp88353/frontend/js/missions.js#15 edit
+
+Change 60 by kv@kv_HP_631 on 2026/09/30 13:48:13
+
+	UPD tactical mission maps and team recommendations; UPD added timed recruitment board
+
+Affected files ...
+
+... //webApp88353/backend/database.js#14 edit
+... //webApp88353/backend/server.js#24 edit
+... //webApp88353/frontend/css/style.css#10 edit
+... //webApp88353/frontend/js/brotherhood.js#8 edit
+... //webApp88353/frontend/js/missions.js#16 edit
+
+Change 61 by kv@kv_HP_631 on 2026/09/30 14:46:10
+
+	UPD replaced direct mission hints with field briefings
+
+Affected files ...
+
+... //webApp88353/frontend/js/missions.js#17 edit
+
+Change 62 by kv@kv_HP_631 on 2026/09/30 14:57:17
+
+	UPD collapsible mission briefs + improved mission intel. display
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#11 edit
+... //webApp88353/frontend/js/missions.js#18 edit
+
+Change 63 by kv@kv_HP_631 on 2026/09/30 15:59:20
+
+	FIX misalignment of mission page mission titles; UPD mission descriptions
+
+Affected files ...
+
+... //webApp88353/backend/server.js#25 edit
+... //webApp88353/frontend/css/style.css#12 edit
+... //webApp88353/frontend/js/missions.js#19 edit
+
+Change 64 by kv@kv_HP_631 on 2026/10/01 09:34:59
+
+	UPD limit recruits to 12 assassins
+
+Affected files ...
+
+... //webApp88353/backend/server.js#26 edit
+... //webApp88353/frontend/js/brotherhood.js#9 edit
+
+Change 65 by kv@kv_HP_631 on 2026/10/01 10:14:56
+
+	FIX brotherhood personnel status; UPD exclude dead and lost assassins from active roster and counts
+
+Affected files ...
+
+... //webApp88353/frontend/js/brotherhood.js#10 edit
+
+Change 66 by kv@kv_HP_631 on 2026/10/01 11:28:40
+
+	ADD brotherhood network page and contacts; UPD intel resource and mission Intel rewards
+
+Affected files ...
+
+... //webApp88353/backend/database.js#15 edit
+... //webApp88353/backend/server.js#27 edit
+... //webApp88353/frontend/js/auth.js#3 edit
+... //webApp88353/frontend/js/network.js#1 add
+... //webApp88353/frontend/pages/network.html#1 add
+
+Change 67 by kv@kv_HP_631 on 2026/10/01 11:35:02
+
+	UPD network tab to site navigation
+
+Affected files ...
+
+... //webApp88353/frontend/js/auth.js#4 edit
+
+Change 68 by kv@kv_HP_631 on 2026/10/06 09:06:23
+
+	UPD mission descriptions; UPD miscelaneous fixes to UI
+
+Affected files ...
+
+... //webApp88353/frontend/css/style.css#13 edit
+... //webApp88353/frontend/index.html#10 edit
+... //webApp88353/frontend/js/auth.js#5 edit
+... //webApp88353/frontend/js/home.js#3 edit
+... //webApp88353/frontend/js/missions.js#20 edit
+... //webApp88353/frontend/pages/brotherhood.html#11 edit
+... //webApp88353/frontend/pages/login.html#5 edit
+... //webApp88353/frontend/pages/missions.html#13 edit
+... //webApp88353/frontend/pages/register.html#6 edit
+
+Change 69 by kv@kv_HP_631 on 2026/10/06 09:24:23
+
+	UPD mission ledger; UPD network tab to have investigation counter, campaign progress counter, separate Apple of eden campaign block
+
+Affected files ...
+
+... //webApp88353/backend/server.js#28 edit
+... //webApp88353/frontend/js/home.js#4 edit
+... //webApp88353/frontend/js/missions.js#21 edit
+... //webApp88353/frontend/js/network.js#2 edit
+... //webApp88353/frontend/pages/network.html#2 edit
+
+Change 70 by kv@kv_HP_631 on 2026/10/14 10:46:22
+
+	UPD homepage updates; ADD preparation for deployment of overarching mission "Apple"
+
+Affected files ...
+
+... //webApp88353/backend/database.js#16 edit
+... //webApp88353/backend/server.js#29 edit
+... //webApp88353/frontend/css/history.css#1 add
+... //webApp88353/frontend/css/style.css#14 edit
+... //webApp88353/frontend/index.html#11 edit
+... //webApp88353/frontend/js/history.js#1 add
+... //webApp88353/frontend/js/missions.js#22 edit
+... //webApp88353/frontend/pages/missions.html#14 edit
+
+Change 71 by kv@kv_HP_631 on 2026/10/14 13:32:35
+
+	UPD network tab has missions characters can be deployed on
+
+Affected files ...
+
+... //webApp88353/backend/database.js#17 edit
+... //webApp88353/backend/server.js#30 edit
+... //webApp88353/frontend/css/history.css#2 edit
+... //webApp88353/frontend/css/style.css#15 edit
+... //webApp88353/frontend/index.html#12 edit
+... //webApp88353/frontend/js/brotherhood.js#11 edit
+... //webApp88353/frontend/js/history.js#2 edit
+... //webApp88353/frontend/js/home.js#5 edit
+... //webApp88353/frontend/js/missions.js#23 edit
+... //webApp88353/frontend/js/network.js#3 edit
+... //webApp88353/frontend/pages/brotherhood.html#12 edit
+... //webApp88353/frontend/pages/missions.html#15 edit
+... //webApp88353/frontend/pages/network.html#3 edit
+
+Change 72 by kv@kv_HP_631 on 2026/10/14 13:52:03
+
+	UPD assassins gather intel through networking; UPD UI
+
+Affected files ...
+
+... //webApp88353/frontend/css/history.css#3 edit
+... //webApp88353/frontend/css/style.css#16 edit
+... //webApp88353/frontend/index.html#13 edit
+... //webApp88353/frontend/js/home.js#6 edit
+
+Change 73 by kv@kv_HP_631 on 2026/10/14 18:08:22
+
+	UPD more missions available now; UPD can take networking missions
+
+Affected files ...
+
+... //webApp88353/backend/database.js#18 edit
+... //webApp88353/frontend/css/history.css#4 edit
+... //webApp88353/frontend/css/style.css#17 edit
+... //webApp88353/frontend/js/home.js#7 edit
+... //webApp88353/frontend/js/missions.js#24 edit
+... //webApp88353/frontend/pages/missions.html#16 edit
+
+Change 74 by kv@kv_HP_631 on 2026/10/14 18:25:32
+
+	UPD networking missions include finding supplies; UPD can assign supplies to regular missions
+
+Affected files ...
+
+... //webApp88353/backend/server.js#31 edit
+... //webApp88353/frontend/js/missions.js#25 edit
+... //webApp88353/frontend/pages/missions.html#17 edit
+
+Change 75 by kv@kv_HP_631 on 2026/10/15 11:40:49
+
+	UPD Brotherhood training and UI theme
+
+Affected files ...
+
+... //webApp88353/backend/server.js#32 edit
+... //webApp88353/frontend/css/style.css#18 edit
+... //webApp88353/frontend/js/auth.js#6 edit
+... //webApp88353/frontend/js/brotherhood.js#12 edit
+... //webApp88353/frontend/pages/brotherhood.html#13 edit
+
+Change 76 by kv@kv_HP_631 on 2026/10/15 16:42:46
+
+	ADD theme; UPD mission progression now has locked missions that dont open up until network missions are done; UPD UI
+
+Affected files ...
+
+... //webApp88353/backend/server.js#33 edit
+... //webApp88353/frontend/css/theme.css#1 add
+... //webApp88353/frontend/index.html#14 edit
+... //webApp88353/frontend/js/home.js#8 edit
+... //webApp88353/frontend/js/missions.js#26 edit
+... //webApp88353/frontend/pages/missions.html#18 edit
+
+Change 77 by kv@kv_HP_631 on 2026/10/15 17:15:58
+
+	FIX text in UI boxes overlapping; FIX mission history now shows as planned; FIX cant take the same mission if one team is already dispatched
+
+Affected files ...
+
+... //webApp88353/frontend/css/ui-fixes.css#1 add
+... //webApp88353/frontend/index.html#15 edit
+... //webApp88353/frontend/js/availability.js#1 add
+... //webApp88353/frontend/js/campaign.js#1 add
+
+Change 78 by kv@kv_HP_631 on 2026/10/15 19:10:16
+
+	UPD history UI, assassin insignia and roster filtering
+
+Affected files ...
+
+... //webApp88353/backend/server.js#34 edit
+... //webApp88353/frontend/css/history.css#5 edit
+... //webApp88353/frontend/css/mission-results.css#1 add
+... //webApp88353/frontend/css/ui-fixes.css#2 edit
+... //webApp88353/frontend/index.html#16 edit
+... //webApp88353/frontend/js/brotherhood.js#13 edit
+... //webApp88353/frontend/js/campaign.js#2 edit
+... //webApp88353/frontend/js/history.js#3 edit
+... //webApp88353/frontend/js/home.js#9 edit
+... //webApp88353/frontend/js/missions.js#27 edit
+... //webApp88353/frontend/pages/brotherhood.html#14 edit
+... //webApp88353/frontend/pages/missions.html#19 edit
+
+Change 79 by kv@kv_HP_631 on 2026/10/15 19:51:21
+
+	ADD operational mission map and filters; UPD recovery layout, brotherhood roster filtering and UI fixes
+
+Affected files ...
+
+... //webApp88353/frontend/css/history.css#6 edit
+... //webApp88353/frontend/css/ui-fixes.css#3 edit
+... //webApp88353/frontend/index.html#17 edit
+... //webApp88353/frontend/js/brotherhood.js#14 edit
+... //webApp88353/frontend/pages/brotherhood.html#15 edit
+... //webApp88353/frontend/pages/missions.html#20 edit
+
+Change 80 by kv@kv_HP_631 on 2026/10/20 09:08:36
+
+	FIX misalignments for Logout button
+
+Affected files ...
+
+... //webApp88353/frontend/css/ui-fixes.css#4 edit
+... //webApp88353/frontend/index.html#18 edit
+... //webApp88353/frontend/js/auth.js#7 edit
+
+Change 81 by kv@kv_HP_631 on 2026/10/20 09:24:23
+
+	UPD Brotherhood roster counting and exclude dead and lost members
+
+Affected files ...
+
+... //webApp88353/frontend/js/auth.js#8 edit
+... //webApp88353/frontend/js/roster-fix.js#1 add
+... //webApp88353/frontend/js/roster-sync.js#1 add
+
+Change 82 by kv@kv_HP_631 on 2026/10/20 09:37:05
+
+	UPD general map sends user to linked completed/available contracts
+
+Affected files ...
+
+... //webApp88353/frontend/css/mission-map.css#1 add
+... //webApp88353/frontend/js/mission-map.js#1 add
+... //webApp88353/frontend/pages/missions.html#21 edit
+
+Change 83 by kv@kv_HP_631 on 2026/10/22 16:12:28
+
+	UPD: fixed recruitment and roster synchronization
+
+Affected files ...
+
+... //webApp88353/backend/server.js#35 edit
+... //webApp88353/frontend/js/brotherhood.js#15 edit
+... //webApp88353/frontend/js/home.js#10 edit
+... //webApp88353/frontend/js/mission-map.js#2 edit
+... //webApp88353/frontend/pages/missions.html#22 edit
+
+Change 84 by kv@kv_HP_631 on 2026/10/22 16:13:06
+
+	FIX training manual aquisition shows up again on the dashboard
+
+Affected files ...
+
+... //webApp88353/frontend/pages/brotherhood.html#16 edit
+
+Change 85 by kv@kv_HP_631 on 2026/10/26 08:55:41
+
+	ADD recent Brotherhood activity feed
+
+Affected files ...
+
+... //webApp88353/backend/database.js#19 edit
+... //webApp88353/backend/server.js#36 edit
+... //webApp88353/frontend/css/activity.css#1 add
+... //webApp88353/frontend/css/ui-fixes.css#5 edit
+... //webApp88353/frontend/index.html#19 edit
+... //webApp88353/frontend/js/activity.js#1 add
+... //webApp88353/frontend/js/brotherhood.js#16 edit
+... //webApp88353/frontend/js/home.js#11 edit
+
+Change 86 by kv@kv_HP_631 on 2026/10/26 10:06:23
+
+	UPD: added recent Brotherhood activity feed
+
+Affected files ...
+
+... //webApp88353/backend/database.js#20 edit
+... //webApp88353/backend/server.js#37 edit
+... //webApp88353/frontend/css/ui-fixes.css#6 edit
+... //webApp88353/frontend/js/home.js#12 edit
+... //webApp88353/frontend/js/missions.js#28 edit
+
+Change 87 by kv@kv_HP_631 on 2026/10/26 10:34:22
+
+	UPD: added activity filters and history expansion
+
+Affected files ...
+
+... //webApp88353/frontend/css/activity.css#2 edit
+... //webApp88353/frontend/js/activity.js#2 edit
+... //webApp88353/frontend/js/home.js#13 edit
+
+Change 88 by kv@kv_HP_631 on 2026/10/26 11:10:10
+
+	UPD corrected bureau upgrade bonuses and effects
+
+Affected files ...
+
+... //webApp88353/backend/server.js#38 edit
+... //webApp88353/frontend/js/home.js#14 edit
+
+Change 89 by kv@kv_HP_631 on 2026/10/26 11:36:05
+
+	UPD added show password buttons to login and registration
+
+Affected files ...
+
+... //webApp88353/frontend/js/auth.js#9 edit
+
+Change 90 by kv@kv_HP_631 on 2026/10/26 11:44:49
+
+	UPD aligned login and registration forms
+
+Affected files ...
+
+... //webApp88353/frontend/css/auth.css#1 add
+... //webApp88353/frontend/pages/login.html#6 edit
+... //webApp88353/frontend/pages/register.html#7 edit
+
+Change 91 by kv@kv_HP_631 on 2026/10/26 11:52:43
+
+	UPD added live registration password validation
+
+Affected files ...
+
+... //webApp88353/frontend/css/auth.css#2 edit
+... //webApp88353/frontend/js/auth.js#10 edit
+
+Change 92 by kv@kv_HP_631 on 2026/10/26 11:54:21
+
+	FIX roster now shows correct number of dead assassins
+
+Affected files ...
+
+... //webApp88353/frontend/js/roster-sync.js#2 edit
+
+Change 93 by kv@kv_HP_631 on 2026/10/26 12:03:24
+
+	FIX roster sync conflict and automatic refresh
+
+Affected files ...
+
+... //webApp88353/frontend/js/roster-sync.js#3 edit
+
+Change 94 by kv@kv_HP_631 on 2026/10/26 15:35:14
+
+	UPD improved registration validation
+
+Affected files ...
+
+... //webApp88353/backend/server.js#39 edit
+... //webApp88353/frontend/js/update-registration.js#1 add
+
+Change 95 by kv@kv_HP_631 on 2026/10/26 15:44:12
+
+	UPD assassin search, filters and sorting
+
+Affected files ...
+
+... //webApp88353/frontend/css/personnel-tools.css#1 add
+... //webApp88353/frontend/js/brotherhood.js#17 edit
+... //webApp88353/frontend/js/personnel-tools.js#1 add
+... //webApp88353/frontend/pages/brotherhood.html#17 edit
+
+Change 96 by kv@kv_HP_631 on 2026/10/26 20:09:08
+
+	ADD Assassin comparison popup
+
+Affected files ...
+
+... //webApp88353/frontend/css/personnel-tools.css#2 edit
+... //webApp88353/frontend/js/personnel-tools.js#2 edit
+
+Change 97 by kv@kv_HP_631 on 2026/10/26 21:37:47
+
+	UPD mission odds before sending assassins for a mission
+
+Affected files ...
+
+... //webApp88353/frontend/js/missions.js#29 edit
+... //webApp88353/update-mission-odds.js#1 add
+... //webApp88353/update_registration.js#1 add
+
+Change 98 by kv@kv_HP_631 on 2026/10/27 12:39:47
+
+	UPD fixed mission board account state
+
+Affected files ...
+
+... //webApp88353/frontend/js/missions.js#30 edit
+... //webApp88353/update_mission_board_state.js#1 add
+
+Change 99 by kv@kv_HP_631 on 2026/10/27 14:32:52
+
+	UPD fixed recovery chance preview and submission
+
+Affected files ...
+
+... //webApp88353/frontend/js/missions.js#31 edit
+... //webApp88353/update_recovery_preview.js#1 add
+
+Change 100 by kv@kv_HP_631 on 2026/11/23 08:59:46
+
+	UPD missions
+
+Affected files ...
+
+... //webApp88353/frontend/css/brotherhood-class-visibility.css#1 add
+... //webApp88353/frontend/css/history.css#7 edit
+... //webApp88353/frontend/css/mission-map.css#2 edit
+... //webApp88353/frontend/css/mission-overview.css#1 add
+... //webApp88353/frontend/index.html#20 edit
+... //webApp88353/frontend/js/brotherhood-class-visibility.js#1 add
+... //webApp88353/frontend/js/mission-overview.js#1 add
+... //webApp88353/frontend/pages/brotherhood.html#18 edit
+... //webApp88353/frontend/pages/login.html#7 edit
+... //webApp88353/frontend/pages/missions.html#23 edit
+... //webApp88353/frontend/pages/network.html#4 edit
+... //webApp88353/frontend/pages/register.html#8 edit
+
