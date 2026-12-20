@@ -2,7 +2,7 @@
 
 Web Application Development Coursework
 
-Jekaterina Velkina, 88353, 4402BDA
+st88353, 4402BDA
 
 ## About
 
