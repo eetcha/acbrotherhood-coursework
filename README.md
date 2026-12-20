@@ -1,46 +1,51 @@
-﻿
-# AC Brotherhood
+﻿# AC Brotherhood
 
 Web Application Development Coursework
 
 Jekaterina Velkina, 88353, 4402BDA
 
-## Project
+## About
 
 For this coursework I made a web application based on the brotherhood management part of Assassin's Creed Brotherhood.
 
-The user can create an account, recruit assassins, send them on missions, manage resources and check previous mission results. Assassins can gain experience, level up or get injured during missions.
+The user can recruit assassins, send them on missions, manage resources and view mission results. Each user has a separate account with their own brotherhood and progress.
 
-## Technologies used
+## Technologies
 
-- HTML, CSS and JavaScript for the frontend
-- Node.js and Express for the backend
-- SQLite for data storage
-- Perforce for version control
+- HTML, CSS and JavaScript
+- Node.js and Express
+- SQLite
+- Perforce
 
 ## How to run
 
-Node.js must be installed.
+Node.js is required. The project was tested with Node.js v24.16.0 on Windows.
 
-Open CMD in the project folder and run:
+Download and unpack the repository. Open CMD in the main project folder and run:
 
     cd backend
-    npm install
+    npm ci --ignore-scripts
     node server.js
 
-Open the address shown in the console in your browser.
+Then open:
 
-## Folders
+http://localhost:3000
 
-- `frontend` - pages, styles, JavaScript and assets
-- `backend` - server and database
+Keep CMD open while using the application.
+
+The `--ignore-scripts` option is used because of an installation issue with better-sqlite3 on Windows.
+
+## Project structure
+
+- `frontend` - HTML pages, CSS, JavaScript and assets
+- `backend` - server, API and database logic
 - `docs` - project documentation and development history
 - `scripts` - scripts used during development
 
-## Version control
+## Development history
 
-I used Perforce during the development of this project. The project was later uploaded to GitHub for submission.
+I originally used Perforce for version control throughout the development. The project was later uploaded to GitHub for submission.
 
-[Full Perforce history](docs/perforce_history.txt) includes the original changelists, dates, descriptions and changed files.
+[Perforce history](docs/perforce_history.txt) contains the original changelists, dates, times, descriptions and lists of changed files.
 
-This project was made for educational purposes.
+[Project documentation](docs/project.md)
